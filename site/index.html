@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talent Index - Kenya</title>
+  <link rel="stylesheet" href="Assets/Styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <h1>Talent Index - Kenya</h1>
+        <p class="subtitle">Last updated: <span id="last-updated">Just now</span></p>
+      </div>
+      <div class="header-actions">
+        <button id="theme-toggle" class="btn-secondary">Toggle theme</button>
+        <a href="https://github.com/Talent-Index" target="_blank" class="btn-primary">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Quick Stats -->
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-value" id="total-repos">-</div>
+        <div class="stat-label">Total Repositories</div>
+        <div class="stat-sublabel">Across all tracks</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="active-contributors">-</div>
+        <div class="stat-label">Active Contributors</div>
+        <div class="stat-sublabel">Of all time</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="total-commits">-</div>
+        <div class="stat-label">Total Commits</div>
+        <div class="stat-sublabel">Of all time</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="active-projects">-</div>
+        <div class="stat-label">Active Projects</div>
+        <div class="stat-sublabel">Recent activity (30d)</div>
+      </div>
+    </section>
+
+    <!-- Top Repositories -->
+    <section class="section">
+      <div class="section-header">
+        <h2>Top Repositories (30d)</h2>
+        <div class="section-controls">
+          <input type="text" id="search-repos" placeholder="Search repos or contributors..." class="search-input">
+          <select id="time-filter" class="filter-select">
+            <option value="30">30d</option>
+            <option value="90">90d</option>
+            <option value="365">1y</option>
+            <option value="all">All time</option>
+          </select>
+          <button id="filter-btn" class="btn-secondary">Filter</button>
+        </div>
+      </div>
+      <div class="table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Repository</th>
+              <th>Track</th>
+              <th>Commits</th>
+              <th>Top contributors</th>
+              <th>Last commit</th>
+            </tr>
+          </thead>
+          <tbody id="repos-table">
+            <tr>
+              <td colspan="6" class="loading">Loading data...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Top Contributors -->
+    <section class="section">
+      <div class="section-header">
+        <h2>Top Contributors (30d)</h2>
+      </div>
+      <div class="contributors-grid" id="contributors-list">
+        <div class="loading">Loading contributors...</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; Talent Index KE - Starter</p>
+    </div>
+  </footer>
+
+  <script src="assets/scripts.js"></script>
+</body>
+</html>

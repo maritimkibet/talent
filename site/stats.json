@@ -1,81 +1,961 @@
 {
-  "org": "Avalanche-Team1-Africa",
-  "generated_at": "2025-09-09T05:21:18.683523Z",
+  "org": "Talent-Index",
+  "generated_at": "2025-11-15T19:43:03.434431Z",
   "window_days": 30,
-  "repos_total": 68,
+  "repos_total": 152,
   "repos": [
     {
-      "name": "team1-dashboard",
-      "full": "Avalanche-Team1-Africa/team1-dashboard",
+      "name": "tembeabtc-journeys",
+      "full": "Talent-Index/tembeabtc-journeys",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 11,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 11
+        }
+      ],
+      "last_commit_at": "2025-11-15T11:00:00Z"
+    },
+    {
+      "name": "grow-science-fresh-shop",
+      "full": "Talent-Index/grow-science-fresh-shop",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 10,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 10
+        }
+      ],
+      "last_commit_at": "2025-11-13T08:45:45Z"
+    },
+    {
+      "name": "flappy-haunt-dojo",
+      "full": "Talent-Index/flappy-haunt-dojo",
       "topics": [],
       "track": null,
       "isPrivate": false,
-      "commits_count": 22,
+      "commits_count": 17,
       "contributors": [
         {
-          "login": "EstherLavender",
+          "login": "SKitavi",
           "commits": 13
         },
         {
-          "login": "JosephNjorog",
-          "commits": 9
+          "login": "kronosapiens",
+          "commits": 4
         }
       ],
-      "last_commit_at": "2025-09-09T05:21:00Z"
+      "last_commit_at": "2025-11-12T09:55:47Z"
     },
     {
-      "name": "PledgR",
-      "full": "Avalanche-Team1-Africa/PledgR",
+      "name": "NYUMBA_HUNT",
+      "full": "Talent-Index/NYUMBA_HUNT",
       "topics": [],
       "track": null,
       "isPrivate": false,
-      "commits_count": 21,
-      "contributors": [
-        {
-          "login": "I-Macharia",
-          "commits": 21
-        }
-      ],
-      "last_commit_at": "2025-08-26T18:16:49Z"
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-01T05:55:14Z"
     },
     {
-      "name": "KweliVote",
-      "full": "Avalanche-Team1-Africa/KweliVote",
+      "name": "Kaboom",
+      "full": "Talent-Index/Kaboom",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "RafaelJohn9",
+          "commits": 2
+        }
+      ],
+      "last_commit_at": "2025-11-10T19:14:33Z"
+    },
+    {
+      "name": "event-vax",
+      "full": "Talent-Index/event-vax",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 3,
+      "contributors": [
+        {
+          "login": "mokayaj857",
+          "commits": 3
+        }
+      ],
+      "last_commit_at": "2025-11-06T08:10:03Z"
+    },
+    {
+      "name": "gender-fair-quest",
+      "full": "Talent-Index/gender-fair-quest",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 10,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 10
+        }
+      ],
+      "last_commit_at": "2025-11-06T08:15:43Z"
+    },
+    {
+      "name": "eventvax",
+      "full": "Talent-Index/eventvax",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 4,
+      "contributors": [
+        {
+          "login": "mokayaj857",
+          "commits": 4
+        }
+      ],
+      "last_commit_at": "2025-11-06T07:16:35Z"
+    },
+    {
+      "name": "smartdigs-ke",
+      "full": "Talent-Index/smartdigs-ke",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 26,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 26
+        }
+      ],
+      "last_commit_at": "2025-11-05T16:24:49Z"
+    },
+    {
+      "name": "memorabilia",
+      "full": "Talent-Index/memorabilia",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 13,
+      "contributors": [
+        {
+          "login": "mwihoti",
+          "commits": 10
+        },
+        {
+          "login": "petermaina002-byte",
+          "commits": 3
+        }
+      ],
+      "last_commit_at": "2025-11-05T05:07:58Z"
+    },
+    {
+      "name": "Certificate-Issuance-System",
+      "full": "Talent-Index/Certificate-Issuance-System",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 4,
+      "contributors": [
+        {
+          "login": "SKitavi",
+          "commits": 4
+        }
+      ],
+      "last_commit_at": "2025-10-27T21:13:01Z"
+    },
+    {
+      "name": "insta-dojo",
+      "full": "Talent-Index/insta-dojo",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 6,
+      "contributors": [
+        {
+          "login": "Prime-victor",
+          "commits": 6
+        }
+      ],
+      "last_commit_at": "2025-11-03T09:42:10Z"
+    },
+    {
+      "name": "flapi",
+      "full": "Talent-Index/flapi",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 20,
+      "contributors": [
+        {
+          "login": "SKitavi",
+          "commits": 12
+        },
+        {
+          "login": "IanoNjuguna",
+          "commits": 8
+        }
+      ],
+      "last_commit_at": "2025-11-03T06:29:28Z"
+    },
+    {
+      "name": "etherpets",
+      "full": "Talent-Index/etherpets",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 28,
+      "contributors": [
+        {
+          "login": "Edwin420s",
+          "commits": 28
+        }
+      ],
+      "last_commit_at": "2025-11-03T02:38:19Z"
+    },
+    {
+      "name": "FractionHome",
+      "full": "Talent-Index/FractionHome",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 90,
+      "contributors": [
+        {
+          "login": "dcccalvin",
+          "commits": 54
+        },
+        {
+          "login": "RafaelJohn9",
+          "commits": 20
+        },
+        {
+          "login": "Ja11ly",
+          "commits": 12
+        },
+        {
+          "login": "SherylNyawira",
+          "commits": 4
+        }
+      ],
+      "last_commit_at": "2025-10-31T20:43:11Z"
+    },
+    {
+      "name": "calculator",
+      "full": "Talent-Index/calculator",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "Imma932",
+          "commits": 2
+        }
+      ],
+      "last_commit_at": "2025-10-29T14:41:57Z"
+    },
+    {
+      "name": "my_portfolio",
+      "full": "Talent-Index/my_portfolio",
       "topics": [],
       "track": null,
       "isPrivate": false,
       "commits_count": 1,
       "contributors": [
         {
-          "login": "snjiraini",
+          "login": "Imma932",
           "commits": 1
         }
       ],
-      "last_commit_at": "2025-08-23T11:30:58Z"
+      "last_commit_at": "2025-10-29T13:48:48Z"
     },
     {
-      "name": "portfolio-starter-kit",
-      "full": "Avalanche-Team1-Africa/portfolio-starter-kit",
+      "name": "gemfinder-kenya",
+      "full": "Talent-Index/gemfinder-kenya",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T14:56:45Z"
+    },
+    {
+      "name": "midnight-",
+      "full": "Talent-Index/midnight-",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 1,
+      "contributors": [
+        {
+          "login": "vulimoemmanuel0-code",
+          "commits": 1
+        }
+      ],
+      "last_commit_at": "2025-10-27T11:25:25Z"
+    },
+    {
+      "name": "Mboga-safi",
+      "full": "Talent-Index/Mboga-safi",
       "topics": [],
       "track": null,
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-08-06T15:53:21Z"
+      "last_commit_at": "2025-10-25T14:16:06Z"
     },
     {
-      "name": "create-issue-action",
-      "full": "Avalanche-Team1-Africa/create-issue-action",
+      "name": "loveable-tribe-hub",
+      "full": "Talent-Index/loveable-tribe-hub",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:03:24Z"
+    },
+    {
+      "name": "usafikwacomrade-brand-buddy",
+      "full": "Talent-Index/usafikwacomrade-brand-buddy",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 6,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 6
+        }
+      ],
+      "last_commit_at": "2025-10-25T14:12:31Z"
+    },
+    {
+      "name": "Mboga-digital",
+      "full": "Talent-Index/Mboga-digital",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 3,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 3
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:00:32Z"
+    },
+    {
+      "name": "elite-clean-connect",
+      "full": "Talent-Index/elite-clean-connect",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:25:23Z"
+    },
+    {
+      "name": "auto-agri-solutions",
+      "full": "Talent-Index/auto-agri-solutions",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 3,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 3
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:34:40Z"
+    },
+    {
+      "name": "farm-youth-ai-chain",
+      "full": "Talent-Index/farm-youth-ai-chain",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:02:55Z"
+    },
+    {
+      "name": "active-watcher",
+      "full": "Talent-Index/active-watcher",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:29:45Z"
+    },
+    {
+      "name": "premium-site-whisperer",
+      "full": "Talent-Index/premium-site-whisperer",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T12:57:31Z"
+    },
+    {
+      "name": "phonetechnichianke",
+      "full": "Talent-Index/phonetechnichianke",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:03:27Z"
+    },
+    {
+      "name": "drive-aid",
+      "full": "Talent-Index/drive-aid",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 5,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 5
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:20:28Z"
+    },
+    {
+      "name": "hub-auto-agro",
+      "full": "Talent-Index/hub-auto-agro",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:06:45Z"
+    },
+    {
+      "name": "beauty-locale-connect",
+      "full": "Talent-Index/beauty-locale-connect",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 3,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 3
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:11:13Z"
+    },
+    {
+      "name": "kindred-mom-care",
+      "full": "Talent-Index/kindred-mom-care",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:04:22Z"
+    },
+    {
+      "name": "kabarak-tech-nexus",
+      "full": "Talent-Index/kabarak-tech-nexus",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:00:00Z"
+    },
+    {
+      "name": "shop-connect-mpesa",
+      "full": "Talent-Index/shop-connect-mpesa",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2
+        }
+      ],
+      "last_commit_at": "2025-10-21T13:34:15Z"
+    },
+    {
+      "name": "avalanche-builder-hub",
+      "full": "Talent-Index/avalanche-builder-hub",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-15T15:04:30Z"
+    },
+    {
+      "name": "BodaSave",
+      "full": "Talent-Index/BodaSave",
       "topics": [],
       "track": null,
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2024-04-26T02:40:31Z"
+      "last_commit_at": "2025-10-14T12:14:45Z"
+    },
+    {
+      "name": "ThriveAI",
+      "full": "Talent-Index/ThriveAI",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-13T13:28:34Z"
+    },
+    {
+      "name": "team1-dashboard",
+      "full": "Talent-Index/team1-dashboard",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-09-09T15:52:05Z"
+    },
+    {
+      "name": "C-PESA",
+      "full": "Talent-Index/C-PESA",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-13T06:25:45Z"
+    },
+    {
+      "name": "baiskeli-safari-kenya",
+      "full": "Talent-Index/baiskeli-safari-kenya",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-11T17:33:23Z"
+    },
+    {
+      "name": "seed-truth-chain",
+      "full": "Talent-Index/seed-truth-chain",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-11T05:36:17Z"
+    },
+    {
+      "name": "Masinde-15",
+      "full": "Talent-Index/Masinde-15",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-10T14:44:20Z"
+    },
+    {
+      "name": "HydroBrain",
+      "full": "Talent-Index/HydroBrain",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-10T14:42:50Z"
+    },
+    {
+      "name": "Avax7",
+      "full": "Talent-Index/Avax7",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-10T14:23:28Z"
+    },
+    {
+      "name": "lift-log-pro-13",
+      "full": "Talent-Index/lift-log-pro-13",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-10T14:26:54Z"
+    },
+    {
+      "name": "uni-buzz-site",
+      "full": "Talent-Index/uni-buzz-site",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-10T13:52:54Z"
+    },
+    {
+      "name": "Mmust-grp-10",
+      "full": "Talent-Index/Mmust-grp-10",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-10T13:52:32Z"
+    },
+    {
+      "name": "Team5",
+      "full": "Talent-Index/Team5",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-10T13:46:55Z"
+    },
+    {
+      "name": "name-galaxy",
+      "full": "Talent-Index/name-galaxy",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-10T13:40:19Z"
+    },
+    {
+      "name": "seedChain",
+      "full": "Talent-Index/seedChain",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-10T13:37:28Z"
+    },
+    {
+      "name": "Echain",
+      "full": "Talent-Index/Echain",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-11-13T16:15:07Z"
+    },
+    {
+      "name": "secure-dev-academy",
+      "full": "Talent-Index/secure-dev-academy",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-08T06:46:04Z"
+    },
+    {
+      "name": "kweli-chain",
+      "full": "Talent-Index/kweli-chain",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-09-30T02:18:12Z"
+    },
+    {
+      "name": "fashion-spark-grid",
+      "full": "Talent-Index/fashion-spark-grid",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-07T12:59:05Z"
+    },
+    {
+      "name": "KANDA-scarfold",
+      "full": "Talent-Index/KANDA-scarfold",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-05T19:05:32Z"
+    },
+    {
+      "name": "setiMVP",
+      "full": "Talent-Index/setiMVP",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-05T08:27:24Z"
+    },
+    {
+      "name": "new-mini-app-quickstart",
+      "full": "Talent-Index/new-mini-app-quickstart",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-02T18:38:44Z"
+    },
+    {
+      "name": "medipay",
+      "full": "Talent-Index/medipay",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-02T18:30:11Z"
+    },
+    {
+      "name": "deploychain",
+      "full": "Talent-Index/deploychain",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-01T19:16:22Z"
+    },
+    {
+      "name": "uchaguzi",
+      "full": "Talent-Index/uchaguzi",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-01T15:00:07Z"
+    },
+    {
+      "name": "MeritBase",
+      "full": "Talent-Index/MeritBase",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-09-30T20:56:07Z"
+    },
+    {
+      "name": "Mshamba",
+      "full": "Talent-Index/Mshamba",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-01T16:04:34Z"
+    },
+    {
+      "name": "merit-base",
+      "full": "Talent-Index/merit-base",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-09-30T22:28:29Z"
+    },
+    {
+      "name": "NewMeritbase",
+      "full": "Talent-Index/NewMeritbase",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-09-30T22:25:08Z"
+    },
+    {
+      "name": "EcoSui",
+      "full": "Talent-Index/EcoSui",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-09-30T21:58:41Z"
+    },
+    {
+      "name": "land-registry",
+      "full": "Talent-Index/land-registry",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-09-30T21:28:38Z"
+    },
+    {
+      "name": "Meta-nexus",
+      "full": "Talent-Index/Meta-nexus",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-09-30T16:33:41Z"
+    },
+    {
+      "name": "food-care-plus",
+      "full": "Talent-Index/food-care-plus",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-09-30T11:24:56Z"
+    },
+    {
+      "name": "keja-yangu",
+      "full": "Talent-Index/keja-yangu",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-09-30T09:45:27Z"
+    },
+    {
+      "name": "lucky3",
+      "full": "Talent-Index/lucky3",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-09-27T03:11:25Z"
+    },
+    {
+      "name": "SafeNest",
+      "full": "Talent-Index/SafeNest",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-09-29T12:11:25Z"
+    },
+    {
+      "name": "clucko",
+      "full": "Talent-Index/clucko",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-09-27T03:21:32Z"
+    },
+    {
+      "name": "suiflow",
+      "full": "Talent-Index/suiflow",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-09-27T02:51:11Z"
+    },
+    {
+      "name": "KweliChain",
+      "full": "Talent-Index/KweliChain",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-09-27T01:52:20Z"
+    },
+    {
+      "name": "kanda",
+      "full": "Talent-Index/kanda",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-09-27T00:00:56Z"
     },
     {
       "name": "APY-Aggregaor",
-      "full": "Avalanche-Team1-Africa/APY-Aggregaor",
+      "full": "Talent-Index/APY-Aggregaor",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -84,8 +964,78 @@
       "last_commit_at": "2025-07-20T13:59:32Z"
     },
     {
+      "name": "PledgR",
+      "full": "Talent-Index/PledgR",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-08-26T18:16:49Z"
+    },
+    {
+      "name": "KweliVote",
+      "full": "Talent-Index/KweliVote",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-08-23T11:31:06Z"
+    },
+    {
+      "name": "Royalty-Music",
+      "full": "Talent-Index/Royalty-Music",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-08-15T09:34:19Z"
+    },
+    {
+      "name": "portfolio-starter-kit",
+      "full": "Talent-Index/portfolio-starter-kit",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-08-06T15:53:21Z"
+    },
+    {
+      "name": "hela",
+      "full": "Talent-Index/hela",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-08-06T13:25:54Z"
+    },
+    {
+      "name": "create-issue-action",
+      "full": "Talent-Index/create-issue-action",
+      "topics": [],
+      "track": null,
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2024-04-26T02:40:31Z"
+    },
+    {
+      "name": "basic-calculator",
+      "full": "Talent-Index/basic-calculator",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-08-01T22:29:12Z"
+    },
+    {
       "name": "Docs",
-      "full": "Avalanche-Team1-Africa/Docs",
+      "full": "Talent-Index/Docs",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -94,8 +1044,43 @@
       "last_commit_at": "2025-07-28T15:27:58Z"
     },
     {
+      "name": "List-of-Projects",
+      "full": "Talent-Index/List-of-Projects",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-07-28T10:54:25Z"
+    },
+    {
+      "name": "chainrivals-AI-Smart-Contract-Debugger",
+      "full": "Talent-Index/chainrivals-AI-Smart-Contract-Debugger",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-07-08T21:06:08Z"
+    },
+    {
+      "name": "ChainRivals",
+      "full": "Talent-Index/ChainRivals",
+      "topics": [
+        "bug-bounty-tools",
+        "security-auditing-tool",
+        "smart-contracts-audit",
+        "web3-gamified-platform"
+      ],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-07-07T03:16:36Z"
+    },
+    {
       "name": "Team---AI-Smart-Contract-Debugger-",
-      "full": "Avalanche-Team1-Africa/Team---AI-Smart-Contract-Debugger-",
+      "full": "Talent-Index/Team---AI-Smart-Contract-Debugger-",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -104,8 +1089,18 @@
       "last_commit_at": "2025-07-04T22:54:55Z"
     },
     {
+      "name": "hedera-explorer",
+      "full": "Talent-Index/hedera-explorer",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2024-12-18T20:53:34Z"
+    },
+    {
       "name": "Tg_mini_app",
-      "full": "Avalanche-Team1-Africa/Tg_mini_app",
+      "full": "Talent-Index/Tg_mini_app",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -115,7 +1110,7 @@
     },
     {
       "name": "Team-10-NightOfCode-",
-      "full": "Avalanche-Team1-Africa/Team-10-NightOfCode-",
+      "full": "Talent-Index/Team-10-NightOfCode-",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -125,7 +1120,7 @@
     },
     {
       "name": "Team-8-NightOfCode-",
-      "full": "Avalanche-Team1-Africa/Team-8-NightOfCode-",
+      "full": "Talent-Index/Team-8-NightOfCode-",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -134,8 +1129,18 @@
       "last_commit_at": "2025-06-20T21:45:17Z"
     },
     {
+      "name": "Team-6-NIghtOfCode-",
+      "full": "Talent-Index/Team-6-NIghtOfCode-",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-06-20T21:39:59Z"
+    },
+    {
       "name": "Team-5-NightOfCode-",
-      "full": "Avalanche-Team1-Africa/Team-5-NightOfCode-",
+      "full": "Talent-Index/Team-5-NightOfCode-",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -145,7 +1150,7 @@
     },
     {
       "name": "Team-4-NightOfCode-",
-      "full": "Avalanche-Team1-Africa/Team-4-NightOfCode-",
+      "full": "Talent-Index/Team-4-NightOfCode-",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -155,7 +1160,7 @@
     },
     {
       "name": "Team-3-NightsOfCode-",
-      "full": "Avalanche-Team1-Africa/Team-3-NightsOfCode-",
+      "full": "Talent-Index/Team-3-NightsOfCode-",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -165,7 +1170,7 @@
     },
     {
       "name": "Team-2-NightOfCode-",
-      "full": "Avalanche-Team1-Africa/Team-2-NightOfCode-",
+      "full": "Talent-Index/Team-2-NightOfCode-",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -175,7 +1180,7 @@
     },
     {
       "name": "Team-1-NightOfCode-",
-      "full": "Avalanche-Team1-Africa/Team-1-NightOfCode-",
+      "full": "Talent-Index/Team-1-NightOfCode-",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -185,7 +1190,7 @@
     },
     {
       "name": "avasend",
-      "full": "Avalanche-Team1-Africa/avasend",
+      "full": "Talent-Index/avasend",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -195,7 +1200,7 @@
     },
     {
       "name": "Chain",
-      "full": "Avalanche-Team1-Africa/Chain",
+      "full": "Talent-Index/Chain",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -205,7 +1210,7 @@
     },
     {
       "name": "Education-Access",
-      "full": "Avalanche-Team1-Africa/Education-Access",
+      "full": "Talent-Index/Education-Access",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -215,7 +1220,7 @@
     },
     {
       "name": "Identity-Access",
-      "full": "Avalanche-Team1-Africa/Identity-Access",
+      "full": "Talent-Index/Identity-Access",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -225,7 +1230,7 @@
     },
     {
       "name": "Avachama",
-      "full": "Avalanche-Team1-Africa/Avachama",
+      "full": "Talent-Index/Avachama",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -235,7 +1240,7 @@
     },
     {
       "name": "Events-Ticketing",
-      "full": "Avalanche-Team1-Africa/Events-Ticketing",
+      "full": "Talent-Index/Events-Ticketing",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -244,18 +1249,24 @@
       "last_commit_at": "2025-06-07T12:23:15Z"
     },
     {
-      "name": "event-vax",
-      "full": "Avalanche-Team1-Africa/event-vax",
-      "topics": [],
+      "name": "Phoenix-Protocol",
+      "full": "Talent-Index/Phoenix-Protocol",
+      "topics": [
+        "cardano",
+        "rollback",
+        "smart-contracts",
+        "web3",
+        "avalache"
+      ],
       "track": null,
-      "isPrivate": false,
+      "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-05-27T17:18:00Z"
+      "last_commit_at": "2025-05-24T14:08:22Z"
     },
     {
       "name": "Daobitat-frontend",
-      "full": "Avalanche-Team1-Africa/Daobitat-frontend",
+      "full": "Talent-Index/Daobitat-frontend",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -265,7 +1276,7 @@
     },
     {
       "name": "Event-Ticketing",
-      "full": "Avalanche-Team1-Africa/Event-Ticketing",
+      "full": "Talent-Index/Event-Ticketing",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -275,7 +1286,7 @@
     },
     {
       "name": "Carbon-Corp",
-      "full": "Avalanche-Team1-Africa/Carbon-Corp",
+      "full": "Talent-Index/Carbon-Corp",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -285,7 +1296,7 @@
     },
     {
       "name": "Daobitat-contracts",
-      "full": "Avalanche-Team1-Africa/Daobitat-contracts",
+      "full": "Talent-Index/Daobitat-contracts",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -295,7 +1306,7 @@
     },
     {
       "name": "carlogix",
-      "full": "Avalanche-Team1-Africa/carlogix",
+      "full": "Talent-Index/carlogix",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -305,7 +1316,7 @@
     },
     {
       "name": "Micro-Lending-System",
-      "full": "Avalanche-Team1-Africa/Micro-Lending-System",
+      "full": "Talent-Index/Micro-Lending-System",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -315,7 +1326,7 @@
     },
     {
       "name": "Emktec-",
-      "full": "Avalanche-Team1-Africa/Emktec-",
+      "full": "Talent-Index/Emktec-",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -325,7 +1336,7 @@
     },
     {
       "name": "heritagechain-protocol",
-      "full": "Avalanche-Team1-Africa/heritagechain-protocol",
+      "full": "Talent-Index/heritagechain-protocol",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -335,7 +1346,7 @@
     },
     {
       "name": "Orion",
-      "full": "Avalanche-Team1-Africa/Orion",
+      "full": "Talent-Index/Orion",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -345,7 +1356,7 @@
     },
     {
       "name": "plastic-soko",
-      "full": "Avalanche-Team1-Africa/plastic-soko",
+      "full": "Talent-Index/plastic-soko",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -354,18 +1365,8 @@
       "last_commit_at": "2025-05-16T22:29:14Z"
     },
     {
-      "name": "Certificate-Issuance-System",
-      "full": "Avalanche-Team1-Africa/Certificate-Issuance-System",
-      "topics": [],
-      "track": null,
-      "isPrivate": false,
-      "commits_count": 0,
-      "contributors": [],
-      "last_commit_at": "2025-05-15T07:11:14Z"
-    },
-    {
       "name": "irungu",
-      "full": "Avalanche-Team1-Africa/irungu",
+      "full": "Talent-Index/irungu",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -375,7 +1376,7 @@
     },
     {
       "name": "MyApplication",
-      "full": "Avalanche-Team1-Africa/MyApplication",
+      "full": "Talent-Index/MyApplication",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -385,7 +1386,7 @@
     },
     {
       "name": "Cell",
-      "full": "Avalanche-Team1-Africa/Cell",
+      "full": "Talent-Index/Cell",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -395,7 +1396,7 @@
     },
     {
       "name": "J-an-john",
-      "full": "Avalanche-Team1-Africa/J-an-john",
+      "full": "Talent-Index/J-an-john",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -405,7 +1406,7 @@
     },
     {
       "name": "unfiled",
-      "full": "Avalanche-Team1-Africa/unfiled",
+      "full": "Talent-Index/unfiled",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -415,7 +1416,7 @@
     },
     {
       "name": "FarmTrace",
-      "full": "Avalanche-Team1-Africa/FarmTrace",
+      "full": "Talent-Index/FarmTrace",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -425,7 +1426,7 @@
     },
     {
       "name": "JuliusMaaTech",
-      "full": "Avalanche-Team1-Africa/JuliusMaaTech",
+      "full": "Talent-Index/JuliusMaaTech",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -435,7 +1436,7 @@
     },
     {
       "name": "BRIAN",
-      "full": "Avalanche-Team1-Africa/BRIAN",
+      "full": "Talent-Index/BRIAN",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -445,7 +1446,7 @@
     },
     {
       "name": "DigiMart",
-      "full": "Avalanche-Team1-Africa/DigiMart",
+      "full": "Talent-Index/DigiMart",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -455,7 +1456,7 @@
     },
     {
       "name": "wisly",
-      "full": "Avalanche-Team1-Africa/wisly",
+      "full": "Talent-Index/wisly",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -465,7 +1466,7 @@
     },
     {
       "name": "Imageclassification-",
-      "full": "Avalanche-Team1-Africa/Imageclassification-",
+      "full": "Talent-Index/Imageclassification-",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -475,7 +1476,7 @@
     },
     {
       "name": "Snow",
-      "full": "Avalanche-Team1-Africa/Snow",
+      "full": "Talent-Index/Snow",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -485,7 +1486,7 @@
     },
     {
       "name": "Gitonga",
-      "full": "Avalanche-Team1-Africa/Gitonga",
+      "full": "Talent-Index/Gitonga",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -495,7 +1496,7 @@
     },
     {
       "name": "app1",
-      "full": "Avalanche-Team1-Africa/app1",
+      "full": "Talent-Index/app1",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -505,7 +1506,7 @@
     },
     {
       "name": "Projecthosisalama",
-      "full": "Avalanche-Team1-Africa/Projecthosisalama",
+      "full": "Talent-Index/Projecthosisalama",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -515,7 +1516,7 @@
     },
     {
       "name": "paul",
-      "full": "Avalanche-Team1-Africa/paul",
+      "full": "Talent-Index/paul",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -525,7 +1526,7 @@
     },
     {
       "name": "GenGram",
-      "full": "Avalanche-Team1-Africa/GenGram",
+      "full": "Talent-Index/GenGram",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -534,8 +1535,18 @@
       "last_commit_at": "2025-03-24T15:09:15Z"
     },
     {
+      "name": "GRAVAX",
+      "full": "Talent-Index/GRAVAX",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-02-01T08:40:03Z"
+    },
+    {
       "name": "Token-Contract-for-Digital-Assets",
-      "full": "Avalanche-Team1-Africa/Token-Contract-for-Digital-Assets",
+      "full": "Talent-Index/Token-Contract-for-Digital-Assets",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -545,7 +1556,7 @@
     },
     {
       "name": "Lottery-DAO",
-      "full": "Avalanche-Team1-Africa/Lottery-DAO",
+      "full": "Talent-Index/Lottery-DAO",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -555,7 +1566,7 @@
     },
     {
       "name": "StableCoin-Project",
-      "full": "Avalanche-Team1-Africa/StableCoin-Project",
+      "full": "Talent-Index/StableCoin-Project",
       "topics": [
         "bankless",
         "decentralized-finance",
@@ -569,7 +1580,7 @@
     },
     {
       "name": "Crowdfunding-team-5",
-      "full": "Avalanche-Team1-Africa/Crowdfunding-team-5",
+      "full": "Talent-Index/Crowdfunding-team-5",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -579,7 +1590,7 @@
     },
     {
       "name": "jengawize",
-      "full": "Avalanche-Team1-Africa/jengawize",
+      "full": "Talent-Index/jengawize",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -589,7 +1600,7 @@
     },
     {
       "name": "Freelancer_Payment_Escrow",
-      "full": "Avalanche-Team1-Africa/Freelancer_Payment_Escrow",
+      "full": "Talent-Index/Freelancer_Payment_Escrow",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -599,7 +1610,7 @@
     },
     {
       "name": "GreenXchange",
-      "full": "Avalanche-Team1-Africa/GreenXchange",
+      "full": "Talent-Index/GreenXchange",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -609,7 +1620,7 @@
     },
     {
       "name": "Rock-Paper-Scissors-Game",
-      "full": "Avalanche-Team1-Africa/Rock-Paper-Scissors-Game",
+      "full": "Talent-Index/Rock-Paper-Scissors-Game",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -619,7 +1630,7 @@
     },
     {
       "name": "Subscription-Management-System",
-      "full": "Avalanche-Team1-Africa/Subscription-Management-System",
+      "full": "Talent-Index/Subscription-Management-System",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -629,7 +1640,7 @@
     },
     {
       "name": "Time-Locked-Savings-Contract",
-      "full": "Avalanche-Team1-Africa/Time-Locked-Savings-Contract",
+      "full": "Talent-Index/Time-Locked-Savings-Contract",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -639,7 +1650,7 @@
     },
     {
       "name": "Charity-Fund",
-      "full": "Avalanche-Team1-Africa/Charity-Fund",
+      "full": "Talent-Index/Charity-Fund",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -649,7 +1660,7 @@
     },
     {
       "name": "Loyalty-Points-Platform",
-      "full": "Avalanche-Team1-Africa/Loyalty-Points-Platform",
+      "full": "Talent-Index/Loyalty-Points-Platform",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -659,7 +1670,7 @@
     },
     {
       "name": "CrowdFunding-Group19",
-      "full": "Avalanche-Team1-Africa/CrowdFunding-Group19",
+      "full": "Talent-Index/CrowdFunding-Group19",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -669,7 +1680,7 @@
     },
     {
       "name": "Rental-Contract-Agreement",
-      "full": "Avalanche-Team1-Africa/Rental-Contract-Agreement",
+      "full": "Talent-Index/Rental-Contract-Agreement",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -678,8 +1689,18 @@
       "last_commit_at": "2025-01-15T20:09:12Z"
     },
     {
+      "name": "demo-repository",
+      "full": "Talent-Index/demo-repository",
+      "topics": [],
+      "track": null,
+      "isPrivate": true,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-01-10T10:22:43Z"
+    },
+    {
       "name": "Avalanche-L1-Days",
-      "full": "Avalanche-Team1-Africa/Avalanche-L1-Days",
+      "full": "Talent-Index/Avalanche-L1-Days",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -689,7 +1710,7 @@
     },
     {
       "name": "GiftRegistry",
-      "full": "Avalanche-Team1-Africa/GiftRegistry",
+      "full": "Talent-Index/GiftRegistry",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -699,7 +1720,7 @@
     },
     {
       "name": "skill-badge-system",
-      "full": "Avalanche-Team1-Africa/skill-badge-system",
+      "full": "Talent-Index/skill-badge-system",
       "topics": [],
       "track": null,
       "isPrivate": false,
@@ -711,61 +1732,105 @@
   "leaderboards": {
     "top_repos_30d": [
       {
-        "repo": "team1-dashboard",
-        "commits": 22
+        "repo": "FractionHome",
+        "commits": 90
       },
       {
-        "repo": "PledgR",
-        "commits": 21
+        "repo": "etherpets",
+        "commits": 28
       },
       {
-        "repo": "KweliVote",
-        "commits": 1
+        "repo": "smartdigs-ke",
+        "commits": 26
       },
       {
-        "repo": "portfolio-starter-kit",
-        "commits": 0
+        "repo": "flapi",
+        "commits": 20
       },
       {
-        "repo": "create-issue-action",
-        "commits": 0
+        "repo": "flappy-haunt-dojo",
+        "commits": 17
       },
       {
-        "repo": "APY-Aggregaor",
-        "commits": 0
+        "repo": "memorabilia",
+        "commits": 13
       },
       {
-        "repo": "Docs",
-        "commits": 0
+        "repo": "tembeabtc-journeys",
+        "commits": 11
       },
       {
-        "repo": "Team---AI-Smart-Contract-Debugger-",
-        "commits": 0
+        "repo": "grow-science-fresh-shop",
+        "commits": 10
       },
       {
-        "repo": "Tg_mini_app",
-        "commits": 0
+        "repo": "gender-fair-quest",
+        "commits": 10
       },
       {
-        "repo": "Team-10-NightOfCode-",
-        "commits": 0
+        "repo": "insta-dojo",
+        "commits": 6
       }
     ],
     "top_contributors_30d": [
       {
-        "login": "I-Macharia",
-        "commits": 21
+        "login": "lovable-dev[bot]",
+        "commits": 99
       },
       {
-        "login": "EstherLavender",
-        "commits": 13
+        "login": "dcccalvin",
+        "commits": 54
       },
       {
-        "login": "JosephNjorog",
-        "commits": 9
+        "login": "SKitavi",
+        "commits": 29
       },
       {
-        "login": "snjiraini",
+        "login": "Edwin420s",
+        "commits": 28
+      },
+      {
+        "login": "RafaelJohn9",
+        "commits": 22
+      },
+      {
+        "login": "Ja11ly",
+        "commits": 12
+      },
+      {
+        "login": "mwihoti",
+        "commits": 10
+      },
+      {
+        "login": "IanoNjuguna",
+        "commits": 8
+      },
+      {
+        "login": "mokayaj857",
+        "commits": 7
+      },
+      {
+        "login": "Prime-victor",
+        "commits": 6
+      },
+      {
+        "login": "kronosapiens",
+        "commits": 4
+      },
+      {
+        "login": "SherylNyawira",
+        "commits": 4
+      },
+      {
+        "login": "petermaina002-byte",
+        "commits": 3
+      },
+      {
+        "login": "Imma932",
+        "commits": 3
+      },
+      {
+        "login": "vulimoemmanuel0-code",
         "commits": 1
       }
     ]

@@ -3,7 +3,7 @@ import os
 import http.server
 import socketserver
 
-PORT = 8080
+PORT = 8082
 DIRECTORY = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")
 
 class Handler(http.server.SimpleHTTPRequestHandler):
