@@ -593,3 +593,200 @@ document.addEventListener('DOMContentLoaded', () => {
   
   console.log('Dashboard initialized');
 });
+
+
+// ===== MODAL FUNCTIONS =====
+
+function closeModal() {
+  const modal = document.getElementById('detailModal');
+  modal.classList.remove('show');
+  setTimeout(() => {
+    modal.style.display = 'none';
+  }, 300);
+}
+
+function openModal(title, content) {
+  const modal = document.getElementById('detailModal');
+  document.getElementById('modal-title').textContent = title;
+  document.getElementById('modal-body').innerHTML = content;
+  modal.style.display = 'flex';
+  setTimeout(() => modal.classList.add('show'), 10);
+}
+
+// Close modal when clicking outside
+document.addEventListener('click', (e) => {
+  const modal = document.getElementById('detailModal');
+  if (e.target === modal) {
+    closeModal();
+  }
+});
+
+// Close modal with Escape key
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    closeModal();
+  }
+});
+
+function showReposModal() {
+  if (!allData) return;
+  
+  const repos = allData.repos.slice(0, 50); // Top 50
+  const content = `
+    <p>Showing top 50 repositories by activity</p>
+    <ul class="modal-list">
+      ${repos.map(repo => `
+        <li class="modal-list-item">
+          <div>
+            <a href="https://github.com/${repo.full}" target="_blank">${repo.name}</a>
+            <div style="font-size: 12px; color: var(--text-secondary); margin-top: 4px;">
+              ${repo.language || 'No language'} • ${repo.commits_count || 0} commits
+            </div>
+          </div>
+          <span class="badge">${repo.track || 'other'}</span>
+        </li>
+      `).join('')}
+    </ul>
+    <p style="margin-top: 16px; text-align: center;">
+      <a href="https://github.com/orgs/Talent-Index/repositories" target="_blank" style="color: var(--accent-color);">
+        View all ${allData.repos_total} repositories on GitHub →
+      </a>
+    </p>
+  `;
+  
+  openModal('📚 All Repositories', content);
+}
+
+function showContributorsModal() {
+  if (!allData) return;
+  
+  const contributors = allData.leaderboards?.top_contributors_30d || [];
+  const content = `
+    <p>Top contributors in the last 30 days</p>
+    <ul class="modal-list">
+      ${contributors.map((contrib, index) => `
+        <li class="modal-list-item">
+          <div style="display: flex; align-items: center; gap: 12px;">
+            <span style="font-weight: bold; color: var(--text-secondary);">#${index + 1}</span>
+            <img src="https://github.com/${contrib.login}.png" 
+                 alt="${contrib.login}" 
+                 style="width: 32px; height: 32px; border-radius: 50%;"
+                 onerror="this.style.display='none'">
+            <a href="https://github.com/${contrib.login}" target="_blank">${contrib.login}</a>
+          </div>
+          <div style="text-align: right;">
+            <div class="badge">${contrib.commits} commits</div>
+            <div style="font-size: 11px; color: var(--text-secondary); margin-top: 4px;">
+              ${contrib.repos_count || 0} repos
+            </div>
+          </div>
+        </li>
+      `).join('')}
+    </ul>
+    <p style="margin-top: 16px; text-align: center;">
+      <a href="https://github.com/orgs/Talent-Index/people" target="_blank" style="color: var(--accent-color);">
+        View all contributors on GitHub →
+      </a>
+    </p>
+  `;
+  
+  openModal('👥 Active Contributors', content);
+}
+
+function showCommitsModal() {
+  if (!allData) return;
+  
+  const topRepos = allData.leaderboards?.top_repos_30d || [];
+  const totalCommits = allData.total_commits || 0;
+  
+  const content = `
+    <p>Total commits in the last 30 days: <strong>${formatNumber(totalCommits)}</strong></p>
+    <h3 style="margin-top: 24px; margin-bottom: 12px; color: var(--text-primary);">Top Repositories by Commits</h3>
+    <ul class="modal-list">
+      ${topRepos.map((repo, index) => `
+        <li class="modal-list-item">
+          <div>
+            <span style="font-weight: bold; color: var(--text-secondary); margin-right: 8px;">#${index + 1}</span>
+            <a href="https://github.com/Talent-Index/${repo.repo}" target="_blank">${repo.repo}</a>
+          </div>
+          <span class="badge">${repo.commits} commits</span>
+        </li>
+      `).join('')}
+    </ul>
+  `;
+  
+  openModal('💻 Commit Activity', content);
+}
+
+function showActiveProjectsModal() {
+  if (!allData) return;
+  
+  const activeRepos = allData.repos
+    .filter(r => r.commits_count > 0)
+    .sort((a, b) => b.commits_count - a.commits_count)
+    .slice(0, 30);
+  
+  const content = `
+    <p>Projects with activity in the last 30 days</p>
+    <ul class="modal-list">
+      ${activeRepos.map(repo => `
+        <li class="modal-list-item">
+          <div>
+            <a href="https://github.com/${repo.full}" target="_blank">${repo.name}</a>
+            <div style="font-size: 12px; color: var(--text-secondary); margin-top: 4px;">
+              ${repo.contributors?.length || 0} contributors • Last: ${formatDate(repo.last_commit_at)}
+            </div>
+          </div>
+          <span class="badge">${repo.commits_count} commits</span>
+        </li>
+      `).join('')}
+    </ul>
+  `;
+  
+  openModal('🚀 Active Projects (30d)', content);
+}
+
+function showLanguagesModal() {
+  if (!allData) return;
+  
+  const langStats = allData.language_stats || {};
+  const sortedLangs = Object.entries(langStats)
+    .sort((a, b) => b[1].bytes - a[1].bytes);
+  
+  const content = `
+    <p>All programming languages used across ${allData.repos_total} repositories</p>
+    <div class="modal-grid">
+      ${sortedLangs.map(([lang, stats]) => `
+        <div class="modal-grid-item">
+          <div class="lang-name">${lang}</div>
+          <div class="lang-count">${stats.repos} repos</div>
+          <div class="lang-count">${(stats.bytes / 1024).toFixed(1)} KB</div>
+        </div>
+      `).join('')}
+    </div>
+  `;
+  
+  openModal('⭐ All Languages', content);
+}
+
+function showOrgMembersModal() {
+  if (!allData) return;
+  
+  const memberCount = allData.org_members || 0;
+  
+  const content = `
+    <p>Total organization members: <strong>${formatNumber(memberCount)}</strong></p>
+    <p style="margin-top: 16px;">This represents the developer density of the Talent Index community.</p>
+    <div style="margin-top: 24px; padding: 20px; background: var(--bg-tertiary); border-radius: 8px; text-align: center;">
+      <p style="margin-bottom: 16px;">View all members and their contributions on GitHub:</p>
+      <a href="https://github.com/orgs/Talent-Index/people" 
+         target="_blank" 
+         class="btn-primary" 
+         style="display: inline-block; padding: 12px 24px; text-decoration: none;">
+        View Organization Members →
+      </a>
+    </div>
+  `;
+  
+  openModal('🏢 Organization Members', content);
+}

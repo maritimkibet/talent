@@ -41,35 +41,35 @@
   <main class="container">
     <!-- Enhanced Quick Stats -->
     <section class="stats-grid">
-      <div class="stat-card">
+      <div class="stat-card clickable" onclick="showReposModal()">
         <div class="stat-icon">📚</div>
         <div class="stat-value" id="total-repos">-</div>
         <div class="stat-label">Total Repositories</div>
-        <div class="stat-sublabel">Across all tracks</div>
+        <div class="stat-sublabel">Click to view all</div>
       </div>
-      <div class="stat-card">
+      <div class="stat-card clickable" onclick="showContributorsModal()">
         <div class="stat-icon">👥</div>
         <div class="stat-value" id="active-contributors">-</div>
         <div class="stat-label">Active Contributors</div>
-        <div class="stat-sublabel">Of all time</div>
+        <div class="stat-sublabel">Click to view all</div>
       </div>
-      <div class="stat-card">
+      <div class="stat-card clickable" onclick="showCommitsModal()">
         <div class="stat-icon">💻</div>
         <div class="stat-value" id="total-commits">-</div>
         <div class="stat-label">Total Commits</div>
-        <div class="stat-sublabel">Of all time</div>
+        <div class="stat-sublabel">Click to view details</div>
       </div>
-      <div class="stat-card">
+      <div class="stat-card clickable" onclick="showActiveProjectsModal()">
         <div class="stat-icon">🚀</div>
         <div class="stat-value" id="active-projects">-</div>
         <div class="stat-label">Active Projects</div>
-        <div class="stat-sublabel">Recent activity (30d)</div>
+        <div class="stat-sublabel">Click to view (30d)</div>
       </div>
-      <div class="stat-card">
+      <div class="stat-card clickable" onclick="showLanguagesModal()">
         <div class="stat-icon">⭐</div>
         <div class="stat-value" id="top-language">-</div>
         <div class="stat-label">Top Language</div>
-        <div class="stat-sublabel">Most used</div>
+        <div class="stat-sublabel">Click to view all</div>
       </div>
       <div class="stat-card">
         <div class="stat-icon">📊</div>
@@ -77,13 +77,22 @@
         <div class="stat-label">Avg Commits/Repo</div>
         <div class="stat-sublabel">Per repository</div>
       </div>
-      <div class="stat-card">
+      <div class="stat-card clickable" onclick="showOrgMembersModal()">
         <div class="stat-icon">🏢</div>
         <div class="stat-value" id="org-members">-</div>
         <div class="stat-label">Organization Members</div>
-        <div class="stat-sublabel">Developer density</div>
+        <div class="stat-sublabel">Click to view on GitHub</div>
       </div>
     </section>
+
+    <!-- Modal for detailed views -->
+    <div id="detailModal" class="modal">
+      <div class="modal-content">
+        <span class="modal-close" onclick="closeModal()">&times;</span>
+        <h2 id="modal-title">Details</h2>
+        <div id="modal-body"></div>
+      </div>
+    </div>
 
     <!-- Charts Section -->
     <section class="charts-grid">
