@@ -1,128 +1,361 @@
-// Load and display dashboard data
-let allData = null;
+// Enhanced Talent Index Dashboard
+// Features: Advanced filtering, charts, export, mobile optimization
 
-// Format numbers
+let allData = null;
+let filteredData = null;
+let charts = {};
+
+// ===== UTILITY FUNCTIONS =====
+
 function formatNumber(num) {
+  if (num >= 1000000) return (num / 1000000).toFixed(1) + 'M';
+  if (num >= 1000) return (num / 1000).toFixed(1) + 'K';
   return num.toLocaleString();
 }
 
-// Format date
 function formatDate(dateStr) {
   if (!dateStr) return '-';
   const date = new Date(dateStr);
+  if (isNaN(date.getTime())) return dateStr;
+  
   const now = new Date();
   const diff = now - date;
   const days = Math.floor(diff / (1000 * 60 * 60 * 24));
   
   if (days === 0) return 'Today';
   if (days === 1) return 'Yesterday';
-  if (days < 30) return `${days}d ago`;
+  if (days < 7) return `${days}d ago`;
+  if (days < 30) return `${Math.floor(days / 7)}w ago`;
   if (days < 365) return `${Math.floor(days / 30)}mo ago`;
-  return date.toLocaleDateString();
+  return `${Math.floor(days / 365)}y ago`;
 }
 
-// Load data from stats.json
+function showLoading(show = true) {
+  const overlay = document.getElementById('loading-overlay');
+  if (overlay) {
+    if (show) {
+      overlay.classList.remove('hidden');
+    } else {
+      setTimeout(() => overlay.classList.add('hidden'), 500);
+    }
+  }
+}
+
+// ===== DATA LOADING =====
+
 async function loadData() {
   try {
+    showLoading(true);
     console.log('Loading stats.json...');
+    
     const response = await fetch('stats.json');
-    if (!response.ok) {
-      throw new Error(`HTTP error! status: ${response.status}`);
-    }
+    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
     
     allData = await response.json();
+    filteredData = allData.repos;
+    
     console.log('Data loaded:', allData);
     
-    if (!allData || !allData.repos) {
-      throw new Error('Invalid data structure');
-    }
-    
-    displayData(allData);
+    // Update UI
+    updateQuickStats();
+    populateLanguageFilter();
+    createCharts();
+    displayRepositories(filteredData);
+    displayContributors();
     
     // Update last updated time
     const lastUpdated = new Date(allData.generated_at);
     document.getElementById('last-updated').textContent = lastUpdated.toLocaleString();
     
+    showLoading(false);
     console.log('Dashboard loaded successfully');
   } catch (error) {
     console.error('Error loading data:', error);
-    document.getElementById('repos-table').innerHTML = 
-      `<tr><td colspan="6" class="loading">Error: ${error.message}. Please check the console.</td></tr>`;
-    document.getElementById('contributors-list').innerHTML = 
-      `<div class="loading">Error loading contributors</div>`;
+    showLoading(false);
+    alert('Failed to load dashboard data. Please refresh the page.');
   }
 }
 
-// Display all data
-function displayData(data) {
-  // Update quick stats
-  const totalRepos = data.repos.length;
-  const totalCommits = data.repos.reduce((sum, r) => sum + (r.commits_count || 0), 0);
-  const activeRepos = data.repos.filter(r => (r.commits_count || 0) > 0).length;
+// ===== QUICK STATS =====
+
+function updateQuickStats() {
+  const repos = allData.repos;
+  const totalRepos = repos.length;
+  const totalCommits = repos.reduce((sum, r) => sum + (r.commits_count || 0), 0);
+  const activeRepos = repos.filter(r => (r.commits_count || 0) > 0).length;
   
+  // Get all unique contributors
   const allContributors = new Set();
-  data.repos.forEach(r => {
+  repos.forEach(r => {
     (r.contributors || []).forEach(c => allContributors.add(c.login));
   });
   
+  // Calculate top language
+  const languages = {};
+  repos.forEach(r => {
+    (r.contributors || []).forEach(c => {
+      const lang = r.language || 'Unknown';
+      languages[lang] = (languages[lang] || 0) + c.commits;
+    });
+  });
+  
+  const topLanguage = Object.entries(languages)
+    .sort((a, b) => b[1] - a[1])[0]?.[0] || 'N/A';
+  
+  // Calculate average commits per repo
+  const avgCommits = activeRepos > 0 ? Math.round(totalCommits / activeRepos) : 0;
+  
+  // Update DOM
   document.getElementById('total-repos').textContent = formatNumber(totalRepos);
   document.getElementById('active-contributors').textContent = formatNumber(allContributors.size);
   document.getElementById('total-commits').textContent = formatNumber(totalCommits);
   document.getElementById('active-projects').textContent = formatNumber(activeRepos);
-  
-  // Display repositories
-  displayRepositories(data.repos);
-  
-  // Display contributors
-  const contributors = data.leaderboards?.top_contributors_30d || data.leaderboards?.top_contributors || [];
-  displayContributors(contributors);
+  document.getElementById('top-language').textContent = topLanguage;
+  document.getElementById('avg-commits').textContent = formatNumber(avgCommits);
 }
 
-// Display repositories table
+// ===== CHARTS =====
+
+function createCharts() {
+  createLanguageChart();
+  createActivityTimeline();
+}
+
+function createLanguageChart() {
+  const ctx = document.getElementById('language-chart');
+  if (!ctx) return;
+  
+  // Count languages
+  const languages = {};
+  allData.repos.forEach(r => {
+    const lang = r.language || 'Unknown';
+    languages[lang] = (languages[lang] || 0) + 1;
+  });
+  
+  // Get top 8 languages
+  const sortedLangs = Object.entries(languages)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 8);
+  
+  const labels = sortedLangs.map(l => l[0]);
+  const data = sortedLangs.map(l => l[1]);
+  
+  const colors = [
+    '#58a6ff', '#3fb950', '#d29922', '#f85149',
+    '#a371f7', '#ff7b72', '#79c0ff', '#ffa657'
+  ];
+  
+  charts.language = new Chart(ctx, {
+    type: 'doughnut',
+    data: {
+      labels: labels,
+      datasets: [{
+        data: data,
+        backgroundColor: colors,
+        borderColor: '#0d1117',
+        borderWidth: 2
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: {
+          position: 'right',
+          labels: {
+            color: '#c9d1d9',
+            padding: 10,
+            font: { size: 11 }
+          }
+        },
+        tooltip: {
+          backgroundColor: '#161b22',
+          titleColor: '#c9d1d9',
+          bodyColor: '#c9d1d9',
+          borderColor: '#30363d',
+          borderWidth: 1,
+          padding: 10,
+          callbacks: {
+            label: function(context) {
+              const total = context.dataset.data.reduce((a, b) => a + b, 0);
+              const percentage = ((context.parsed / total) * 100).toFixed(1);
+              return `${context.label}: ${context.parsed} repos (${percentage}%)`;
+            }
+          }
+        }
+      }
+    }
+  });
+}
+
+function createActivityTimeline() {
+  const ctx = document.getElementById('activity-timeline');
+  if (!ctx) return;
+  
+  // Get top 10 repos by commits
+  const topRepos = [...allData.repos]
+    .sort((a, b) => (b.commits_count || 0) - (a.commits_count || 0))
+    .slice(0, 10);
+  
+  const labels = topRepos.map(r => r.name.length > 20 ? r.name.substring(0, 20) + '...' : r.name);
+  const data = topRepos.map(r => r.commits_count || 0);
+  
+  charts.activity = new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: labels,
+      datasets: [{
+        label: 'Commits',
+        data: data,
+        backgroundColor: 'rgba(88, 166, 255, 0.7)',
+        borderColor: '#58a6ff',
+        borderWidth: 1,
+        borderRadius: 4
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          backgroundColor: '#161b22',
+          titleColor: '#c9d1d9',
+          bodyColor: '#c9d1d9',
+          borderColor: '#30363d',
+          borderWidth: 1,
+          padding: 10
+        }
+      },
+      scales: {
+        y: {
+          beginAtZero: true,
+          grid: { color: '#30363d' },
+          ticks: { color: '#8b949e' }
+        },
+        x: {
+          grid: { display: false },
+          ticks: { 
+            color: '#8b949e',
+            maxRotation: 45,
+            minRotation: 45
+          }
+        }
+      }
+    }
+  });
+}
+
+// ===== FILTERS =====
+
+function populateLanguageFilter() {
+  const languages = new Set();
+  allData.repos.forEach(r => {
+    if (r.language) languages.add(r.language);
+  });
+  
+  const select = document.getElementById('language-filter');
+  const sorted = Array.from(languages).sort();
+  
+  sorted.forEach(lang => {
+    const option = document.createElement('option');
+    option.value = lang;
+    option.textContent = lang;
+    select.appendChild(option);
+  });
+}
+
+function applyFilters() {
+  const searchTerm = document.getElementById('search-repos').value.toLowerCase();
+  const language = document.getElementById('language-filter').value;
+  const sortBy = document.getElementById('sort-by').value;
+  
+  // Filter
+  filteredData = allData.repos.filter(repo => {
+    const matchesSearch = !searchTerm || 
+      repo.name.toLowerCase().includes(searchTerm) ||
+      (repo.track || '').toLowerCase().includes(searchTerm) ||
+      (repo.contributors || []).some(c => c.login.toLowerCase().includes(searchTerm));
+    
+    const matchesLanguage = language === 'all' || repo.language === language;
+    
+    return matchesSearch && matchesLanguage;
+  });
+  
+  // Sort
+  switch(sortBy) {
+    case 'commits':
+      filteredData.sort((a, b) => (b.commits_count || 0) - (a.commits_count || 0));
+      break;
+    case 'recent':
+      filteredData.sort((a, b) => new Date(b.last_commit_at) - new Date(a.last_commit_at));
+      break;
+    case 'name':
+      filteredData.sort((a, b) => a.name.localeCompare(b.name));
+      break;
+    case 'contributors':
+      filteredData.sort((a, b) => (b.contributors?.length || 0) - (a.contributors?.length || 0));
+      break;
+  }
+  
+  // Update results count
+  document.getElementById('results-count').textContent = 
+    `Showing ${filteredData.length} of ${allData.repos.length} repositories`;
+  
+  displayRepositories(filteredData);
+}
+
+function clearFilters() {
+  document.getElementById('search-repos').value = '';
+  document.getElementById('language-filter').value = 'all';
+  document.getElementById('sort-by').value = 'commits';
+  filteredData = allData.repos;
+  applyFilters();
+}
+
+// ===== DISPLAY FUNCTIONS =====
+
 function displayRepositories(repos) {
   const tbody = document.getElementById('repos-table');
   
   if (!repos || repos.length === 0) {
-    tbody.innerHTML = '<tr><td colspan="6" class="loading">No repositories found</td></tr>';
+    tbody.innerHTML = '<tr><td colspan="7" class="loading">No repositories found</td></tr>';
     return;
   }
   
-  // Sort by commits (descending)
-  const sortedRepos = [...repos].sort((a, b) => (b.commits_count || 0) - (a.commits_count || 0));
-  
-  // Take top 10
-  const topRepos = sortedRepos.slice(0, 10);
-  
-  tbody.innerHTML = topRepos.map((repo, index) => {
+  tbody.innerHTML = repos.map((repo, index) => {
     const topContributors = (repo.contributors || [])
-      .slice(0, 3)
+      .slice(0, 2)
       .map(c => `<a href="https://github.com/${c.login}" target="_blank">${c.login}</a>`)
       .join(', ') || '-';
+    
+    const contributorCount = repo.contributors?.length || 0;
+    const moreText = contributorCount > 2 ? ` +${contributorCount - 2}` : '';
     
     return `
       <tr>
         <td>${index + 1}</td>
         <td><a href="https://github.com/${repo.full}" target="_blank">${repo.name}</a></td>
+        <td>${repo.language || '-'}</td>
         <td>${repo.track || 'other'}</td>
         <td>${formatNumber(repo.commits_count || 0)}</td>
-        <td>${topContributors}</td>
+        <td>${topContributors}${moreText}</td>
         <td>${formatDate(repo.last_commit_at)}</td>
       </tr>
     `;
   }).join('');
 }
 
-// Display contributors
-function displayContributors(contributors) {
+function displayContributors() {
   const container = document.getElementById('contributors-list');
+  const contributors = allData.leaderboards?.top_contributors_30d || [];
   
   if (!contributors || contributors.length === 0) {
     container.innerHTML = '<div class="loading">No contributors found</div>';
     return;
   }
   
-  // Take top 10
-  const topContributors = contributors.slice(0, 10);
+  const topContributors = contributors.slice(0, 12);
   
   container.innerHTML = topContributors.map(contributor => `
     <div class="contributor-card">
@@ -142,47 +375,87 @@ function displayContributors(contributors) {
   `).join('');
 }
 
-// Search functionality
-function setupSearch() {
-  const searchInput = document.getElementById('search-repos');
-  const timeFilter = document.getElementById('time-filter');
+// ===== EXPORT FUNCTIONS =====
+
+function exportToCSV() {
+  const data = filteredData || allData.repos;
   
-  searchInput.addEventListener('input', filterRepositories);
-  timeFilter.addEventListener('change', filterRepositories);
-  document.getElementById('filter-btn').addEventListener('click', filterRepositories);
+  // CSV headers
+  let csv = 'Repository,Language,Track,Commits,Contributors,Last Activity\n';
+  
+  // CSV rows
+  data.forEach(repo => {
+    const contributors = (repo.contributors || []).map(c => c.login).join(';');
+    csv += `"${repo.name}","${repo.language || ''}","${repo.track || ''}",${repo.commits_count || 0},"${contributors}","${repo.last_commit_at}"\n`;
+  });
+  
+  // Download
+  const blob = new Blob([csv], { type: 'text/csv' });
+  const url = window.URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `talent-index-${new Date().toISOString().split('T')[0]}.csv`;
+  a.click();
+  window.URL.revokeObjectURL(url);
 }
 
-// Filter repositories
-function filterRepositories() {
-  if (!allData) return;
+function exportToPDF() {
+  // Simple text-based PDF export
+  const data = filteredData || allData.repos;
+  const topRepos = data.slice(0, 20);
   
-  const searchTerm = document.getElementById('search-repos').value.toLowerCase();
+  let content = 'TALENT INDEX KENYA - DASHBOARD REPORT\n\n';
+  content += `Generated: ${new Date().toLocaleString()}\n\n`;
+  content += `Total Repositories: ${allData.repos.length}\n`;
+  content += `Total Commits: ${allData.repos.reduce((s, r) => s + (r.commits_count || 0), 0)}\n\n`;
+  content += 'TOP 20 REPOSITORIES:\n\n';
   
-  let filtered = allData.repos;
+  topRepos.forEach((repo, i) => {
+    content += `${i + 1}. ${repo.name}\n`;
+    content += `   Language: ${repo.language || 'N/A'} | Commits: ${repo.commits_count || 0}\n`;
+    content += `   ${repo.full}\n\n`;
+  });
   
-  // Apply search filter
-  if (searchTerm) {
-    filtered = filtered.filter(repo => {
-      const nameMatch = repo.name.toLowerCase().includes(searchTerm);
-      const trackMatch = (repo.track || '').toLowerCase().includes(searchTerm);
-      const contributorMatch = (repo.contributors || []).some(c => 
-        c.login.toLowerCase().includes(searchTerm)
-      );
-      return nameMatch || trackMatch || contributorMatch;
-    });
-  }
-  
-  displayRepositories(filtered);
+  // Create downloadable text file (simplified PDF alternative)
+  const blob = new Blob([content], { type: 'text/plain' });
+  const url = window.URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `talent-index-report-${new Date().toISOString().split('T')[0]}.txt`;
+  a.click();
+  window.URL.revokeObjectURL(url);
 }
 
-// Theme toggle
+// ===== THEME TOGGLE =====
+
 function setupTheme() {
   const themeToggle = document.getElementById('theme-toggle');
+  const themeIcon = document.getElementById('theme-icon');
+  
+  function updateTheme() {
+    const isLight = document.body.classList.contains('light-theme');
+    themeIcon.textContent = isLight ? '☀️' : '🌙';
+    localStorage.setItem('theme', isLight ? 'light' : 'dark');
+    
+    // Update charts
+    if (charts.language) {
+      const textColor = isLight ? '#24292f' : '#c9d1d9';
+      charts.language.options.plugins.legend.labels.color = textColor;
+      charts.language.update();
+    }
+    if (charts.activity) {
+      const textColor = isLight ? '#24292f' : '#c9d1d9';
+      const gridColor = isLight ? '#d0d7de' : '#30363d';
+      charts.activity.options.scales.y.ticks.color = textColor;
+      charts.activity.options.scales.x.ticks.color = textColor;
+      charts.activity.options.scales.y.grid.color = gridColor;
+      charts.activity.update();
+    }
+  }
   
   themeToggle.addEventListener('click', () => {
     document.body.classList.toggle('light-theme');
-    const isLight = document.body.classList.contains('light-theme');
-    localStorage.setItem('theme', isLight ? 'light' : 'dark');
+    updateTheme();
   });
   
   // Load saved theme
@@ -190,11 +463,95 @@ function setupTheme() {
   if (savedTheme === 'light') {
     document.body.classList.add('light-theme');
   }
+  updateTheme();
 }
 
-// Initialize
+// ===== COUNTY MAP INTEGRATION =====
+
+function initializeCountyMap() {
+  if (typeof calculateCountyStats === 'undefined' || typeof createKenyaMap === 'undefined') {
+    console.warn('County map functions not loaded');
+    return;
+  }
+  
+  const countyStats = calculateCountyStats(allData.repos);
+  createKenyaMap('kenya-map', countyStats);
+  
+  // County sort handler
+  const countySort = document.getElementById('county-sort');
+  if (countySort) {
+    countySort.addEventListener('change', () => {
+      const sortBy = countySort.value;
+      const sortedStats = Object.values(countyStats).sort((a, b) => {
+        if (sortBy === 'developers') return b.developerCount - a.developerCount;
+        if (sortBy === 'commits') return b.commits - a.commits;
+        if (sortBy === 'name') return a.name.localeCompare(b.name);
+        return 0;
+      });
+      
+      // Recreate map with sorted data
+      const sortedObj = {};
+      sortedStats.forEach(county => {
+        sortedObj[county.name] = county;
+      });
+      createKenyaMap('kenya-map', sortedObj);
+    });
+  }
+}
+
+// ===== TIME-BASED FILTERING =====
+
+function applyTimeFilter() {
+  const timeFilter = document.getElementById('time-filter');
+  if (!timeFilter) return;
+  
+  const days = parseInt(timeFilter.value);
+  if (days === 'all' || isNaN(days)) return;
+  
+  const cutoffDate = new Date();
+  cutoffDate.setDate(cutoffDate.getDate() - days);
+  
+  filteredData = filteredData.filter(repo => {
+    if (!repo.last_commit_at) return false;
+    const repoDate = new Date(repo.last_commit_at);
+    return repoDate >= cutoffDate;
+  });
+}
+
+// ===== CONTRIBUTOR FILTERING =====
+
+function setupContributorFilter() {
+  const contributorFilter = document.getElementById('contributor-filter');
+  if (!contributorFilter) return;
+  
+  contributorFilter.addEventListener('change', () => {
+    displayContributors();
+  });
+}
+
+// ===== INITIALIZATION =====
+
 document.addEventListener('DOMContentLoaded', () => {
-  loadData();
-  setupSearch();
+  // Load data
+  loadData().then(() => {
+    // Initialize county map after data loads
+    initializeCountyMap();
+  });
+  
+  // Setup theme
   setupTheme();
+  
+  // Event listeners
+  document.getElementById('search-repos').addEventListener('input', applyFilters);
+  document.getElementById('language-filter').addEventListener('change', applyFilters);
+  document.getElementById('time-filter').addEventListener('change', applyFilters);
+  document.getElementById('sort-by').addEventListener('change', applyFilters);
+  document.getElementById('clear-filters').addEventListener('click', clearFilters);
+  document.getElementById('export-csv').addEventListener('click', exportToCSV);
+  document.getElementById('export-pdf').addEventListener('click', exportToPDF);
+  
+  // Setup contributor filter
+  setupContributorFilter();
+  
+  console.log('Dashboard initialized');
 });
