@@ -1,323 +1,312 @@
 # 🌍 Talent Index - Kenya Tech Dashboard
 
-> **A comprehensive dashboard tracking technical talent across Kenya's 47 counties**
+> A comprehensive dashboard tracking technical talent across Kenya's 47 counties
 
-[![Status](https://img.shields.io/badge/Status-Production%20Ready-success)](.)
-[![Version](https://img.shields.io/badge/Version-2.0.0-blue)](.)
-[![Features](https://img.shields.io/badge/Features-10%2F10-brightgreen)](.)
-[![Docs](https://img.shields.io/badge/Docs-Complete-informational)](.)
+[![Live Demo](https://img.shields.io/badge/demo-live-success)](https://talent-index-dashboard.web.app)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Firebase](https://img.shields.io/badge/hosting-Firebase-orange)](https://firebase.google.com)
+
+![Dashboard Preview](image.png)
 
 ---
 
-## 🎉 Project Complete!
+## ✨ Features
 
-**All 6 requested features + 4 bonus features have been implemented!**
+### 📊 **Data Visualization**
+- Interactive language distribution chart (doughnut)
+- Activity timeline chart (bar chart)
+- Real-time statistics cards
+- County-based heatmap (47 counties)
 
-### ✅ What's Included
+### 🔍 **Advanced Filtering**
+- Real-time search across repos, contributors, and languages
+- Filter by programming language
+- Time range filter (7/30/90/365 days)
+- Sort by commits, recent activity, name, or contributors
+- Results count display
 
-- 📊 **Charts & Visualizations** - Language distribution & activity timeline
-- 🔍 **Advanced Search & Filters** - Real-time search with multiple filters
-- 📥 **Export Functionality** - CSV and PDF/TXT export
-- 📱 **Mobile Responsive** - Optimized for all devices
-- ⏳ **Loading States** - Smooth transitions and skeleton loaders
-- 📈 **6 Stats Cards** - Comprehensive metrics display
-- 🗺️ **County Mapping** - All 47 Kenya counties with heatmap
-- 🤖 **Automated Sync** - Daily data updates via GitHub Actions
-- 🔐 **Authentication** - JWT-based auth system ready
-- 🌙 **Theme Toggle** - Dark/Light mode with persistence
+### 📥 **Export Capabilities**
+- Export data to CSV format
+- Export reports to PDF/TXT
+- Timestamped filenames
+- One-click download
+
+### 📱 **Responsive Design**
+- Mobile-first approach
+- Touch-friendly controls
+- Optimized for all screen sizes
+- Adaptive layouts
+
+### 🎨 **User Experience**
+- Dark/Light theme toggle
+- Smooth loading states
+- Skeleton loaders
+- Progress indicators
+- Error handling
+
+### 🗺️ **County Mapping**
+- All 47 Kenya counties
+- Developer density heatmap
+- County-level statistics
+- Population data
+- Top languages per county
 
 ---
 
 ## 🚀 Quick Start
 
-### View Live Demo
-👉 **[Live Dashboard](https://talent-index-dashboard.web.app)** (Deploy to see yours!)
+### Prerequisites
+- Python 3.10+
+- Node.js (for Firebase CLI)
+- Firebase account
+- GitHub personal access token
 
-### Run Locally
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-username/team1-dashboard.git
+   cd team1-dashboard
+   ```
+
+2. **Install dependencies**
+   ```bash
+   cd backend
+   pip install -r requirements.txt
+   ```
+
+3. **Set up environment variables**
+   ```bash
+   cp backend/.env.example backend/.env
+   # Edit .env and add your tokens
+   ```
+
+4. **Run locally**
+   ```bash
+   python3 serve.py
+   ```
+   Open http://localhost:8000
+
+---
+
+## 📊 Data Collection
+
+### Sync GitHub Data
+
 ```bash
-# Clone the repository
-git clone https://github.com/your-org/team1-dashboard.git
-cd team1-dashboard
-
-# Run the dashboard
-python3 serve.py
-
-# Open in browser
-# http://localhost:8000
+cd backend
+python3 sync_data.py
 ```
 
-### Deploy in 30 Minutes
-See **[DEPLOY_NOW.md](./DEPLOY_NOW.md)** for quick deployment guide.
+This will:
+- Fetch all repositories from the Talent-Index organization
+- Collect contributor statistics
+- Calculate commit counts
+- Generate `site/stats.json`
+
+### Automated Updates
+
+The dashboard uses GitHub Actions to automatically update data daily at 2:00 AM UTC.
 
 ---
 
-## 📚 Documentation
+## 🌐 Deployment
 
-### 🎯 Getting Started
-- **[START_HERE.md](./START_HERE.md)** - Complete setup guide
-- **[QUICK_REFERENCE.md](./QUICK_REFERENCE.md)** - One-page reference
-- **[VISUAL_SUMMARY.md](./VISUAL_SUMMARY.md)** - Visual overview
+### Deploy to Firebase
 
-### 🚀 Deployment
-- **[DEPLOY_NOW.md](./DEPLOY_NOW.md)** - Quick deploy (30 min) ⭐
-- **[DEPLOYMENT_GUIDE.md](./DEPLOYMENT_GUIDE.md)** - Full deployment guide
+1. **Install Firebase CLI**
+   ```bash
+   npm install -g firebase-tools
+   ```
 
-### 📖 Features & Technical
-- **[FEATURES_COMPLETED.md](./FEATURES_COMPLETED.md)** - All features documented
-- **[COMPLETION_SUMMARY.md](./COMPLETION_SUMMARY.md)** - Project summary
-- **[IMPLEMENTATION_GUIDE.md](./IMPLEMENTATION_GUIDE.md)** - Technical details
-- **[SUPABASE_SETUP.md](./SUPABASE_SETUP.md)** - Database setup
+2. **Login to Firebase**
+   ```bash
+   firebase login
+   ```
 
-### 🔮 Future
-- **[PROJECT_ROADMAP.md](./PROJECT_ROADMAP.md)** - Phase 2 plans
+3. **Initialize Firebase** (first time only)
+   ```bash
+   firebase init hosting
+   ```
 
----
+4. **Deploy**
+   ```bash
+   firebase deploy
+   ```
 
-## 🎯 Features Overview
-
-### Dashboard Features
-```
-✅ Real-time GitHub data tracking
-✅ Interactive charts (Chart.js)
-✅ Advanced search & filtering
-✅ Export to CSV/PDF
-✅ Mobile responsive design
-✅ Loading states & animations
-✅ 6 comprehensive stat cards
-✅ Dark/Light theme toggle
-```
-
-### County Mapping
-```
-✅ All 47 Kenya counties
-✅ Developer density heatmap
-✅ County-level statistics
-✅ Interactive county cards
-✅ Population data
-✅ Top languages per county
-```
-
-### Automation
-```
-✅ Daily automated data sync
-✅ GitHub Actions workflow
-✅ Auto-commit & deploy
-✅ Error logging & reports
-✅ Manual trigger option
-```
+Your dashboard will be live at: `https://your-project.firebaseapp.com`
 
 ---
 
-## 🏗️ Architecture
-
-```
-Frontend (Firebase)
-    ↓
-Backend API (Railway/Render)
-    ↓
-Database (Supabase PostgreSQL)
-    ↓
-GitHub API (Data Source)
-    ↓
-GitHub Actions (Automation)
-```
-
----
-
-## 📊 Tech Stack
+## 🛠️ Tech Stack
 
 ### Frontend
-- HTML5, CSS3, JavaScript (ES6+)
-- Chart.js for visualizations
-- Responsive design (mobile-first)
-- Firebase Hosting
+- **HTML5** - Semantic markup
+- **CSS3** - Modern styling with CSS Grid & Flexbox
+- **JavaScript (ES6+)** - Vanilla JS for interactivity
+- **Chart.js** - Data visualization
 
 ### Backend
-- Python 3.10+
-- Flask API
-- GitHub API integration
-- Supabase PostgreSQL
+- **Python 3.10+** - Data collection scripts
+- **Flask** - API server (optional)
+- **PyGithub** - GitHub API integration
 
-### DevOps
-- GitHub Actions (CI/CD)
-- Automated daily sync
-- Railway/Render deployment
+### Hosting & Deployment
+- **Firebase Hosting** - Frontend hosting
+- **GitHub Actions** - CI/CD automation
 
----
-
-## 🎨 Screenshots
-
-### Dashboard Overview
-![Dashboard](image.png)
-
-### County Heatmap
-*Interactive map showing developer distribution across 47 counties*
-
-### Charts & Analytics
-*Language distribution and activity timeline charts*
+### Data Sources
+- **GitHub API** - Repository and contributor data
+- **Kenya Counties Data** - Geographic and demographic information
 
 ---
 
-## 🚀 Deployment
+## 📁 Project Structure
 
-### Prerequisites
-- GitHub account
-- Supabase account (free tier)
-- Railway or Render account (free tier)
-- Firebase account (free tier)
-
-### Quick Deploy (30 minutes)
-```bash
-# 1. Deploy Backend
-railway up
-
-# 2. Deploy Frontend
-firebase deploy
-
-# 3. Setup Automation
-# Add GitHub secrets and enable Actions
+```
+team1-dashboard/
+├── site/                      # Frontend files
+│   ├── index.html            # Main dashboard
+│   ├── stats.json            # Data file
+│   └── assets/
+│       ├── scripts.js        # Dashboard logic
+│       ├── styles.css        # Styling
+│       └── kenya-map.js      # County mapping
+├── backend/                   # Backend scripts
+│   ├── sync_data.py          # Data collection
+│   ├── app.py                # API server
+│   ├── automated_sync.py     # Automated sync
+│   └── collectors/
+│       └── github_collector.py
+├── .github/
+│   └── workflows/
+│       └── daily-sync.yml    # GitHub Actions
+├── firebase.json             # Firebase config
+└── README.md                 # This file
 ```
 
-See **[DEPLOY_NOW.md](./DEPLOY_NOW.md)** for detailed steps.
+---
+
+## 🔧 Configuration
+
+### Environment Variables
+
+Create a `.env` file in the `backend/` directory:
+
+```bash
+# GitHub API
+GITHUB_TOKEN=your_github_personal_access_token
+
+# Optional
+SECRET_KEY=your_secret_key_for_api
+```
+
+### GitHub Token Permissions
+
+Your GitHub token needs:
+- `repo` - Access to repositories
+- `read:org` - Read organization data
 
 ---
 
-## 📈 Data Sources
+## 📈 Features Breakdown
 
-### GitHub API
-- Talent-Index organization repositories
-- Contributor statistics
-- Commit history
-- Activity metrics
+### Dashboard Components
 
-### County Data
-- 47 Kenya counties with coordinates
-- Population statistics
-- Geographic boundaries
-- Developer mapping
+1. **Stats Cards** (6 cards)
+   - Total Repositories
+   - Active Contributors
+   - Total Commits
+   - Active Projects
+   - Top Language
+   - Average Commits per Repo
 
----
+2. **Charts** (2 charts)
+   - Language Distribution (Doughnut)
+   - Activity Timeline (Bar)
 
-## 🔄 Automated Updates
+3. **Repository Explorer**
+   - Searchable table
+   - Sortable columns
+   - Filterable data
+   - Contributor links
 
-The dashboard automatically updates daily at 2:00 AM UTC via GitHub Actions:
+4. **County Map**
+   - 47 Kenya counties
+   - Developer statistics
+   - Interactive cards
+   - Heatmap visualization
 
-1. Fetch latest GitHub data
-2. Process and transform
-3. Update database
-4. Generate stats.json
-5. Deploy to Firebase
-
-Manual trigger available in GitHub Actions tab.
+5. **Top Contributors**
+   - GitHub avatars
+   - Commit counts
+   - Profile links
 
 ---
 
 ## 🤝 Contributing
 
-We welcome contributions! Here's how:
+Contributions are welcome! Here's how you can help:
 
 1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test thoroughly
-5. Submit a pull request
-
-See [IMPLEMENTATION_GUIDE.md](./IMPLEMENTATION_GUIDE.md) for technical details.
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
 ---
 
 ## 📝 License
 
-MIT License - feel free to use this project for your own purposes.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
 ## 🙏 Acknowledgments
 
-- **Talent-Index Organization** - For the vision
-- **Kenya Tech Community** - For the inspiration
+- **Talent-Index Organization** - For the vision and support
+- **Kenya Tech Community** - For inspiration
 - **Contributors** - For making this possible
 
 ---
 
 ## 📞 Support
 
-### Documentation
-Check the comprehensive docs in the repository:
-- Setup guides
-- Deployment guides
-- Technical documentation
-- Feature documentation
-
-### Issues
-Found a bug or have a suggestion?
-- Open an issue on GitHub
-- Check existing documentation first
-- Provide detailed information
+- **Issues**: [GitHub Issues](https://github.com/your-username/team1-dashboard/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/your-username/team1-dashboard/discussions)
 
 ---
 
-## 🎯 Project Status
+## 🎯 Roadmap
 
-| Component | Status | Version |
-|-----------|--------|---------|
-| Frontend | ✅ Complete | 2.0.0 |
-| Backend | ✅ Complete | 2.0.0 |
-| Database | ✅ Complete | 1.0.0 |
-| Automation | ✅ Complete | 1.0.0 |
-| Documentation | ✅ Complete | 1.0.0 |
-| **Overall** | **✅ Production Ready** | **2.0.0** |
+### Current Version (v2.0.0)
+- ✅ All core features implemented
+- ✅ Mobile responsive
+- ✅ County mapping
+- ✅ Automated sync
 
----
-
-## 🔮 What's Next?
-
-### Phase 2 (Optional)
-- Twitter integration
-- AI classification
-- Grant spotting automation
-- Predictive analytics
-- Natural language queries
-- Time-series tracking
-
-See [PROJECT_ROADMAP.md](./PROJECT_ROADMAP.md) for details.
-
----
-
-## 📊 Quick Stats
-
-- **Features**: 10/10 complete
-- **Documentation**: 10 comprehensive files
-- **Code Quality**: Production-ready
-- **Test Coverage**: Functional testing complete
-- **Performance**: <2s page load
-- **Mobile**: Fully responsive
-- **Deployment**: Ready for production
-
----
-
-## 🎉 Ready to Deploy?
-
-1. **Quick Start**: [DEPLOY_NOW.md](./DEPLOY_NOW.md) (30 min)
-2. **Full Guide**: [DEPLOYMENT_GUIDE.md](./DEPLOYMENT_GUIDE.md) (1-2 hours)
-3. **Technical**: [IMPLEMENTATION_GUIDE.md](./IMPLEMENTATION_GUIDE.md)
+### Future Enhancements
+- [ ] Twitter integration
+- [ ] AI-powered classification
+- [ ] Grant spotting automation
+- [ ] Predictive analytics
+- [ ] Real-time updates
+- [ ] Time-series tracking
 
 ---
 
 **Built with ❤️ for the Kenyan tech community**
 
-*Last Updated: November 23, 2025*
-*Version: 2.0.0*
-*Status: Production Ready* ✅
+🇰🇪 **Empowering Kenya's Tech Talent** 🚀
 
 ---
 
-## 🔗 Quick Links
+## 📊 Stats
 
-- [Live Demo](#) (Deploy to see yours!)
-- [Documentation](./START_HERE.md)
-- [Deploy Guide](./DEPLOY_NOW.md)
-- [Features](./FEATURES_COMPLETED.md)
-- [Roadmap](./PROJECT_ROADMAP.md)
+![GitHub stars](https://img.shields.io/github/stars/your-username/team1-dashboard?style=social)
+![GitHub forks](https://img.shields.io/github/forks/your-username/team1-dashboard?style=social)
+![GitHub watchers](https://img.shields.io/github/watchers/your-username/team1-dashboard?style=social)
 
-**Let's build the future of tech in Kenya!** 🚀🇰🇪
+---
+
+*Last Updated: November 2025*
