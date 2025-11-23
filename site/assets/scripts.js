@@ -80,9 +80,9 @@ async function loadData() {
 
 function updateQuickStats() {
   const repos = allData.repos;
-  const totalRepos = repos.length;
-  const totalCommits = repos.reduce((sum, r) => sum + (r.commits_count || 0), 0);
-  const activeRepos = repos.filter(r => (r.commits_count || 0) > 0).length;
+  const totalRepos = allData.repos_total || repos.length;
+  const totalCommits = allData.total_commits || repos.reduce((sum, r) => sum + (r.commits_count || 0), 0);
+  const activeRepos = allData.active_repos || repos.filter(r => (r.commits_count || 0) > 0).length;
   
   // Get all unique contributors
   const allContributors = new Set();
@@ -90,20 +90,28 @@ function updateQuickStats() {
     (r.contributors || []).forEach(c => allContributors.add(c.login));
   });
   
-  // Calculate top language
-  const languages = {};
-  repos.forEach(r => {
-    (r.contributors || []).forEach(c => {
+  // Calculate top language from language_stats if available
+  let topLanguage = 'N/A';
+  if (allData.language_stats) {
+    const sortedLangs = Object.entries(allData.language_stats)
+      .sort((a, b) => b[1].bytes - a[1].bytes);
+    topLanguage = sortedLangs[0]?.[0] || 'N/A';
+  } else {
+    // Fallback to counting from repos
+    const languages = {};
+    repos.forEach(r => {
       const lang = r.language || 'Unknown';
-      languages[lang] = (languages[lang] || 0) + c.commits;
+      languages[lang] = (languages[lang] || 0) + 1;
     });
-  });
-  
-  const topLanguage = Object.entries(languages)
-    .sort((a, b) => b[1] - a[1])[0]?.[0] || 'N/A';
+    topLanguage = Object.entries(languages)
+      .sort((a, b) => b[1] - a[1])[0]?.[0] || 'N/A';
+  }
   
   // Calculate average commits per repo
   const avgCommits = activeRepos > 0 ? Math.round(totalCommits / activeRepos) : 0;
+  
+  // Get org members count (developer density)
+  const orgMembers = allData.org_members || allContributors.size;
   
   // Update DOM
   document.getElementById('total-repos').textContent = formatNumber(totalRepos);
@@ -112,6 +120,12 @@ function updateQuickStats() {
   document.getElementById('active-projects').textContent = formatNumber(activeRepos);
   document.getElementById('top-language').textContent = topLanguage;
   document.getElementById('avg-commits').textContent = formatNumber(avgCommits);
+  
+  // Update org members if element exists
+  const orgMembersEl = document.getElementById('org-members');
+  if (orgMembersEl) {
+    orgMembersEl.textContent = formatNumber(orgMembers);
+  }
 }
 
 // ===== CHARTS =====
@@ -125,12 +139,20 @@ function createLanguageChart() {
   const ctx = document.getElementById('language-chart');
   if (!ctx) return;
   
-  // Count languages
-  const languages = {};
-  allData.repos.forEach(r => {
-    const lang = r.language || 'Unknown';
-    languages[lang] = (languages[lang] || 0) + 1;
-  });
+  // Use language_stats if available, otherwise count from repos
+  let languages = {};
+  if (allData.language_stats) {
+    // Use bytes of code for more accurate representation
+    languages = Object.fromEntries(
+      Object.entries(allData.language_stats).map(([lang, stats]) => [lang, stats.bytes])
+    );
+  } else {
+    // Fallback to counting repos
+    allData.repos.forEach(r => {
+      const lang = r.language || 'Unknown';
+      languages[lang] = (languages[lang] || 0) + 1;
+    });
+  }
   
   // Get top 8 languages
   const sortedLangs = Object.entries(languages)
@@ -179,7 +201,16 @@ function createLanguageChart() {
             label: function(context) {
               const total = context.dataset.data.reduce((a, b) => a + b, 0);
               const percentage = ((context.parsed / total) * 100).toFixed(1);
-              return `${context.label}: ${context.parsed} repos (${percentage}%)`;
+              const label = context.label;
+              
+              // Show bytes or repo count
+              if (allData.language_stats) {
+                const bytes = context.parsed;
+                const kb = (bytes / 1024).toFixed(1);
+                return `${label}: ${kb} KB (${percentage}%)`;
+              } else {
+                return `${label}: ${context.parsed} repos (${percentage}%)`;
+              }
             }
           }
         }
@@ -332,11 +363,18 @@ function displayRepositories(repos) {
     const contributorCount = repo.contributors?.length || 0;
     const moreText = contributorCount > 2 ? ` +${contributorCount - 2}` : '';
     
+    // Show primary language with tooltip for all languages
+    let languageDisplay = repo.language || '-';
+    if (repo.languages && Object.keys(repo.languages).length > 1) {
+      const allLangs = Object.keys(repo.languages).join(', ');
+      languageDisplay = `<span title="${allLangs}">${repo.language} +${Object.keys(repo.languages).length - 1}</span>`;
+    }
+    
     return `
       <tr>
         <td>${index + 1}</td>
         <td><a href="https://github.com/${repo.full}" target="_blank">${repo.name}</a></td>
-        <td>${repo.language || '-'}</td>
+        <td>${languageDisplay}</td>
         <td>${repo.track || 'other'}</td>
         <td>${formatNumber(repo.commits_count || 0)}</td>
         <td>${topContributors}${moreText}</td>

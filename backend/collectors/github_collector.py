@@ -20,17 +20,23 @@ class GitHubCollector:
         })
         self.base_url = "https://api.github.com"
     
-    def get_organization_repos(self, org: str) -> List[Dict]:
+    def get_organization_repos(self, org: str, include_private: bool = True) -> List[Dict]:
         """Get all repositories from an organization"""
         repos = []
         page = 1
         
         while True:
             url = f"{self.base_url}/orgs/{org}/repos"
-            params = {"page": page, "per_page": 100, "sort": "updated"}
+            params = {
+                "page": page, 
+                "per_page": 100, 
+                "sort": "updated",
+                "type": "all" if include_private else "public"
+            }
             
             response = self.session.get(url, params=params)
             if response.status_code != 200:
+                print(f"Error fetching repos page {page}: {response.status_code}")
                 break
             
             data = response.json()
@@ -71,6 +77,69 @@ class GitHubCollector:
             time.sleep(0.5)
         
         return commits
+    
+    def get_repo_languages(self, owner: str, repo: str) -> Dict[str, int]:
+        """Get language breakdown for a repository"""
+        url = f"{self.base_url}/repos/{owner}/{repo}/languages"
+        response = self.session.get(url)
+        
+        if response.status_code == 200:
+            return response.json()
+        return {}
+    
+    def get_repo_contributors(self, owner: str, repo: str) -> List[Dict]:
+        """Get all contributors for a repository"""
+        contributors = []
+        page = 1
+        
+        while True:
+            url = f"{self.base_url}/repos/{owner}/{repo}/contributors"
+            params = {"page": page, "per_page": 100, "anon": "true"}
+            
+            response = self.session.get(url)
+            if response.status_code != 200:
+                break
+            
+            data = response.json()
+            if not data:
+                break
+            
+            contributors.extend(data)
+            page += 1
+            
+            if len(data) < 100:
+                break
+            
+            time.sleep(0.5)
+        
+        return contributors
+    
+    def get_organization_members(self, org: str) -> List[Dict]:
+        """Get all members of an organization"""
+        members = []
+        page = 1
+        
+        while True:
+            url = f"{self.base_url}/orgs/{org}/members"
+            params = {"page": page, "per_page": 100}
+            
+            response = self.session.get(url, params=params)
+            if response.status_code != 200:
+                break
+            
+            data = response.json()
+            if not data:
+                break
+            
+            members.extend(data)
+            page += 1
+            
+            if len(data) < 100:
+                break
+            
+            time.sleep(0.5)
+        
+        return members
     
     def get_user_profile(self, username: str) -> Optional[Dict]:
         """Get detailed user profile"""

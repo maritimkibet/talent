@@ -1,1067 +1,2463 @@
 {
   "org": "Talent-Index",
-  "generated_at": "2025-11-15T19:43:03.434431Z",
+  "generated_at": "2025-11-23T23:13:49.410954Z",
   "window_days": 30,
-  "repos_total": 152,
+  "repos_total": 168,
+  "org_members": 425,
+  "active_repos": 43,
+  "total_commits": 404,
+  "language_stats": {
+    "TypeScript": {
+      "repos": 88,
+      "bytes": 20119716
+    },
+    "CSS": {
+      "repos": 111,
+      "bytes": 754302
+    },
+    "HTML": {
+      "repos": 92,
+      "bytes": 1621015
+    },
+    "JavaScript": {
+      "repos": 115,
+      "bytes": 16749323
+    },
+    "Cairo": {
+      "repos": 4,
+      "bytes": 106380
+    },
+    "PLpgSQL": {
+      "repos": 11,
+      "bytes": 59798
+    },
+    "Shell": {
+      "repos": 16,
+      "bytes": 160120
+    },
+    "Rust": {
+      "repos": 2,
+      "bytes": 22335
+    },
+    "Solidity": {
+      "repos": 52,
+      "bytes": 4280129
+    },
+    "Python": {
+      "repos": 11,
+      "bytes": 24276228
+    },
+    "Jupyter Notebook": {
+      "repos": 1,
+      "bytes": 125311
+    },
+    "Move": {
+      "repos": 8,
+      "bytes": 1928783
+    },
+    "Dockerfile": {
+      "repos": 3,
+      "bytes": 5225
+    },
+    "Makefile": {
+      "repos": 4,
+      "bytes": 5942
+    },
+    "EJS": {
+      "repos": 1,
+      "bytes": 8749
+    },
+    "C++": {
+      "repos": 1,
+      "bytes": 6014
+    },
+    "Go": {
+      "repos": 1,
+      "bytes": 46967
+    },
+    "Nix": {
+      "repos": 3,
+      "bytes": 3840
+    },
+    "Ruby": {
+      "repos": 1,
+      "bytes": 134153
+    },
+    "PowerShell": {
+      "repos": 3,
+      "bytes": 18212
+    },
+    "MDX": {
+      "repos": 1,
+      "bytes": 9524
+    },
+    "Haskell": {
+      "repos": 1,
+      "bytes": 20554
+    }
+  },
   "repos": [
     {
-      "name": "tembeabtc-journeys",
-      "full": "Talent-Index/tembeabtc-journeys",
+      "name": "FractionHome",
+      "full": "Talent-Index/FractionHome",
       "topics": [],
-      "track": null,
-      "isPrivate": true,
-      "commits_count": 11,
-      "contributors": [
-        {
-          "login": "lovable-dev[bot]",
-          "commits": 11
-        }
-      ],
-      "last_commit_at": "2025-11-15T11:00:00Z"
-    },
-    {
-      "name": "grow-science-fresh-shop",
-      "full": "Talent-Index/grow-science-fresh-shop",
-      "topics": [],
-      "track": null,
-      "isPrivate": true,
-      "commits_count": 10,
-      "contributors": [
-        {
-          "login": "lovable-dev[bot]",
-          "commits": 10
-        }
-      ],
-      "last_commit_at": "2025-11-13T08:45:45Z"
-    },
-    {
-      "name": "flappy-haunt-dojo",
-      "full": "Talent-Index/flappy-haunt-dojo",
-      "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 290816,
+        "CSS": 4230,
+        "TypeScript": 765,
+        "Shell": 731,
+        "Solidity": 595,
+        "HTML": 350
+      },
       "isPrivate": false,
-      "commits_count": 17,
+      "commits_count": 84,
       "contributors": [
         {
-          "login": "SKitavi",
-          "commits": 13
+          "login": "dcccalvin",
+          "commits": 53,
+          "total_contributions": 55
         },
-        {
-          "login": "kronosapiens",
-          "commits": 4
-        }
-      ],
-      "last_commit_at": "2025-11-12T09:55:47Z"
-    },
-    {
-      "name": "NYUMBA_HUNT",
-      "full": "Talent-Index/NYUMBA_HUNT",
-      "topics": [],
-      "track": null,
-      "isPrivate": false,
-      "commits_count": 0,
-      "contributors": [],
-      "last_commit_at": "2025-10-01T05:55:14Z"
-    },
-    {
-      "name": "Kaboom",
-      "full": "Talent-Index/Kaboom",
-      "topics": [],
-      "track": null,
-      "isPrivate": false,
-      "commits_count": 2,
-      "contributors": [
         {
           "login": "RafaelJohn9",
-          "commits": 2
-        }
-      ],
-      "last_commit_at": "2025-11-10T19:14:33Z"
-    },
-    {
-      "name": "event-vax",
-      "full": "Talent-Index/event-vax",
-      "topics": [],
-      "track": null,
-      "isPrivate": false,
-      "commits_count": 3,
-      "contributors": [
-        {
-          "login": "mokayaj857",
-          "commits": 3
-        }
-      ],
-      "last_commit_at": "2025-11-06T08:10:03Z"
-    },
-    {
-      "name": "gender-fair-quest",
-      "full": "Talent-Index/gender-fair-quest",
-      "topics": [],
-      "track": null,
-      "isPrivate": true,
-      "commits_count": 10,
-      "contributors": [
-        {
-          "login": "lovable-dev[bot]",
-          "commits": 10
-        }
-      ],
-      "last_commit_at": "2025-11-06T08:15:43Z"
-    },
-    {
-      "name": "eventvax",
-      "full": "Talent-Index/eventvax",
-      "topics": [],
-      "track": null,
-      "isPrivate": false,
-      "commits_count": 4,
-      "contributors": [
-        {
-          "login": "mokayaj857",
-          "commits": 4
-        }
-      ],
-      "last_commit_at": "2025-11-06T07:16:35Z"
-    },
-    {
-      "name": "smartdigs-ke",
-      "full": "Talent-Index/smartdigs-ke",
-      "topics": [],
-      "track": null,
-      "isPrivate": true,
-      "commits_count": 26,
-      "contributors": [
-        {
-          "login": "lovable-dev[bot]",
-          "commits": 26
-        }
-      ],
-      "last_commit_at": "2025-11-05T16:24:49Z"
-    },
-    {
-      "name": "memorabilia",
-      "full": "Talent-Index/memorabilia",
-      "topics": [],
-      "track": null,
-      "isPrivate": false,
-      "commits_count": 13,
-      "contributors": [
-        {
-          "login": "mwihoti",
-          "commits": 10
+          "commits": 12,
+          "total_contributions": 25
         },
         {
-          "login": "petermaina002-byte",
-          "commits": 3
-        }
-      ],
-      "last_commit_at": "2025-11-05T05:07:58Z"
-    },
-    {
-      "name": "Certificate-Issuance-System",
-      "full": "Talent-Index/Certificate-Issuance-System",
-      "topics": [],
-      "track": null,
-      "isPrivate": false,
-      "commits_count": 4,
-      "contributors": [
-        {
-          "login": "SKitavi",
-          "commits": 4
-        }
-      ],
-      "last_commit_at": "2025-10-27T21:13:01Z"
-    },
-    {
-      "name": "insta-dojo",
-      "full": "Talent-Index/insta-dojo",
-      "topics": [],
-      "track": null,
-      "isPrivate": false,
-      "commits_count": 6,
-      "contributors": [
-        {
-          "login": "Prime-victor",
-          "commits": 6
-        }
-      ],
-      "last_commit_at": "2025-11-03T09:42:10Z"
-    },
-    {
-      "name": "flapi",
-      "full": "Talent-Index/flapi",
-      "topics": [],
-      "track": null,
-      "isPrivate": false,
-      "commits_count": 20,
-      "contributors": [
-        {
-          "login": "SKitavi",
-          "commits": 12
+          "login": "Ja11ly",
+          "commits": 10,
+          "total_contributions": 12
         },
         {
-          "login": "IanoNjuguna",
-          "commits": 8
+          "login": "FaizaSuraw",
+          "commits": 5,
+          "total_contributions": 5
+        },
+        {
+          "login": "SherylNyawira",
+          "commits": 4,
+          "total_contributions": 8
         }
       ],
-      "last_commit_at": "2025-11-03T06:29:28Z"
+      "last_commit_at": "2025-11-22T00:54:52Z",
+      "stars": 5,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "avalanche-spark-launch",
+      "full": "Talent-Index/avalanche-spark-launch",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 308907,
+        "Solidity": 7628,
+        "Shell": 4224,
+        "CSS": 3141,
+        "HTML": 1149,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 65,
+      "contributors": [
+        {
+          "login": "kla-x",
+          "commits": 58,
+          "total_contributions": 58
+        },
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 7,
+          "total_contributions": 7
+        }
+      ],
+      "last_commit_at": "2025-11-22T02:08:14Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "etherpets",
       "full": "Talent-Index/etherpets",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 616895,
+        "Solidity": 42497,
+        "CSS": 3487,
+        "Dockerfile": 633,
+        "HTML": 562
+      },
       "isPrivate": false,
       "commits_count": 28,
       "contributors": [
         {
           "login": "Edwin420s",
-          "commits": 28
+          "commits": 28,
+          "total_contributions": 28
         }
       ],
-      "last_commit_at": "2025-11-03T02:38:19Z"
+      "last_commit_at": "2025-11-03T02:38:19Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
-      "name": "FractionHome",
-      "full": "Talent-Index/FractionHome",
+      "name": "smartdigs-ke",
+      "full": "Talent-Index/smartdigs-ke",
       "topics": [],
-      "track": null,
-      "isPrivate": false,
-      "commits_count": 90,
-      "contributors": [
-        {
-          "login": "dcccalvin",
-          "commits": 54
-        },
-        {
-          "login": "RafaelJohn9",
-          "commits": 20
-        },
-        {
-          "login": "Ja11ly",
-          "commits": 12
-        },
-        {
-          "login": "SherylNyawira",
-          "commits": 4
-        }
-      ],
-      "last_commit_at": "2025-10-31T20:43:11Z"
-    },
-    {
-      "name": "calculator",
-      "full": "Talent-Index/calculator",
-      "topics": [],
-      "track": null,
-      "isPrivate": false,
-      "commits_count": 2,
-      "contributors": [
-        {
-          "login": "Imma932",
-          "commits": 2
-        }
-      ],
-      "last_commit_at": "2025-10-29T14:41:57Z"
-    },
-    {
-      "name": "my_portfolio",
-      "full": "Talent-Index/my_portfolio",
-      "topics": [],
-      "track": null,
-      "isPrivate": false,
-      "commits_count": 1,
-      "contributors": [
-        {
-          "login": "Imma932",
-          "commits": 1
-        }
-      ],
-      "last_commit_at": "2025-10-29T13:48:48Z"
-    },
-    {
-      "name": "gemfinder-kenya",
-      "full": "Talent-Index/gemfinder-kenya",
-      "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 356428,
+        "CSS": 3347,
+        "PLpgSQL": 1935,
+        "HTML": 1485,
+        "JavaScript": 846
+      },
       "isPrivate": true,
-      "commits_count": 2,
+      "commits_count": 26,
       "contributors": [
         {
           "login": "lovable-dev[bot]",
-          "commits": 2
+          "commits": 26,
+          "total_contributions": 26
         }
       ],
-      "last_commit_at": "2025-10-25T14:56:45Z"
+      "last_commit_at": "2025-11-05T16:24:49Z",
+      "stars": 2,
+      "forks": 0,
+      "description": null
     },
     {
-      "name": "midnight-",
-      "full": "Talent-Index/midnight-",
+      "name": "flapi",
+      "full": "Talent-Index/flapi",
       "topics": [],
-      "track": null,
-      "isPrivate": true,
-      "commits_count": 1,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 57390,
+        "Cairo": 4430,
+        "HTML": 2613,
+        "CSS": 2172
+      },
+      "isPrivate": false,
+      "commits_count": 21,
       "contributors": [
         {
-          "login": "vulimoemmanuel0-code",
-          "commits": 1
+          "login": "SKitavi",
+          "commits": 12,
+          "total_contributions": 12
+        },
+        {
+          "login": "IanoNjuguna",
+          "commits": 9,
+          "total_contributions": 9
         }
       ],
-      "last_commit_at": "2025-10-27T11:25:25Z"
+      "last_commit_at": "2025-11-23T10:18:54Z",
+      "stars": 0,
+      "forks": 2,
+      "description": "Flappy Bird. Deployed on the Starknet Sepolia Testnet"
     },
     {
-      "name": "Mboga-safi",
-      "full": "Talent-Index/Mboga-safi",
+      "name": "flappy-haunt-dojo",
+      "full": "Talent-Index/flappy-haunt-dojo",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 30317,
+        "Cairo": 5961,
+        "HTML": 4700,
+        "Shell": 4025,
+        "CSS": 1964
+      },
       "isPrivate": false,
-      "commits_count": 0,
-      "contributors": [],
-      "last_commit_at": "2025-10-25T14:16:06Z"
+      "commits_count": 17,
+      "contributors": [
+        {
+          "login": "SKitavi",
+          "commits": 13,
+          "total_contributions": 13
+        },
+        {
+          "login": "kronosapiens",
+          "commits": 4,
+          "total_contributions": 13
+        }
+      ],
+      "last_commit_at": "2025-11-12T09:55:47Z",
+      "stars": 1,
+      "forks": 2,
+      "description": "Halloween-themed Flappy Bird game on Dojo Engine and Starknet"
     },
     {
-      "name": "loveable-tribe-hub",
-      "full": "Talent-Index/loveable-tribe-hub",
+      "name": "DataScience_With_Willington_Juma",
+      "full": "Talent-Index/DataScience_With_Willington_Juma",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "Jupyter Notebook",
+      "languages": {
+        "Jupyter Notebook": 125311,
+        "Python": 2879
+      },
+      "isPrivate": false,
+      "commits_count": 15,
+      "contributors": [
+        {
+          "login": "samrato",
+          "commits": 14,
+          "total_contributions": 19
+        },
+        {
+          "login": "omangakevin",
+          "commits": 1,
+          "total_contributions": 1
+        }
+      ],
+      "last_commit_at": "2025-11-19T04:01:19Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "This repository contains a hands-on learning track for Data Science, designed and delivered at Masinde Muliro University of Science and Technology (MMUST). As a Track Lead, I developed this repo to guide students through foundational concepts, practical exercises, and real-world datasets, helping them gain confidence in Data Science and analytical "
+    },
+    {
+      "name": "fund-flow",
+      "full": "Talent-Index/fund-flow",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 201661,
+        "CSS": 2910,
+        "HTML": 913,
+        "JavaScript": 846
+      },
       "isPrivate": true,
-      "commits_count": 2,
+      "commits_count": 14,
+      "contributors": [
+        {
+          "login": "Stella-055",
+          "commits": 6,
+          "total_contributions": 6
+        },
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 5,
+          "total_contributions": 5
+        },
+        {
+          "login": "34ERAT",
+          "commits": 3,
+          "total_contributions": 3
+        }
+      ],
+      "last_commit_at": "2025-11-23T14:31:48Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "tembeabtc-journeys",
+      "full": "Talent-Index/tembeabtc-journeys",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 213144,
+        "PLpgSQL": 5669,
+        "CSS": 3419,
+        "HTML": 1137,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 11,
       "contributors": [
         {
           "login": "lovable-dev[bot]",
-          "commits": 2
+          "commits": 11,
+          "total_contributions": 11
         }
       ],
-      "last_commit_at": "2025-10-25T13:03:24Z"
+      "last_commit_at": "2025-11-15T11:00:00Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
-      "name": "usafikwacomrade-brand-buddy",
-      "full": "Talent-Index/usafikwacomrade-brand-buddy",
+      "name": "campus-crowd-fund",
+      "full": "Talent-Index/campus-crowd-fund",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 222962,
+        "Solidity": 18106,
+        "JavaScript": 15538,
+        "CSS": 5331,
+        "HTML": 1246
+      },
+      "isPrivate": false,
+      "commits_count": 10,
+      "contributors": [
+        {
+          "login": "rick868",
+          "commits": 7,
+          "total_contributions": 7
+        },
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 3,
+          "total_contributions": 3
+        }
+      ],
+      "last_commit_at": "2025-11-22T12:20:48Z",
+      "stars": 0,
+      "forks": 3,
+      "description": null
+    },
+    {
+      "name": "grow-science-fresh-shop",
+      "full": "Talent-Index/grow-science-fresh-shop",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 241708,
+        "CSS": 2504,
+        "HTML": 1255,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 10,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 10,
+          "total_contributions": 10
+        }
+      ],
+      "last_commit_at": "2025-11-13T08:45:45Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "zen-retail-aid",
+      "full": "Talent-Index/zen-retail-aid",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 234273,
+        "PLpgSQL": 3857,
+        "CSS": 3052,
+        "HTML": 1197,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 9,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 9,
+          "total_contributions": 9
+        }
+      ],
+      "last_commit_at": "2025-11-09T18:19:54Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "eventpass-pro",
+      "full": "Talent-Index/eventpass-pro",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 180882,
+        "Python": 50155,
+        "Solidity": 8807,
+        "JavaScript": 4701,
+        "CSS": 2337,
+        "HTML": 1156
+      },
+      "isPrivate": true,
+      "commits_count": 7,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 7,
+          "total_contributions": 7
+        }
+      ],
+      "last_commit_at": "2025-11-22T00:25:43Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "gender-fair-quest",
+      "full": "Talent-Index/gender-fair-quest",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 219013,
+        "CSS": 4134,
+        "HTML": 1850,
+        "JavaScript": 846
+      },
       "isPrivate": true,
       "commits_count": 6,
       "contributors": [
         {
           "login": "lovable-dev[bot]",
-          "commits": 6
+          "commits": 6,
+          "total_contributions": 10
         }
       ],
-      "last_commit_at": "2025-10-25T14:12:31Z"
+      "last_commit_at": "2025-11-06T08:15:43Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
-      "name": "Mboga-digital",
-      "full": "Talent-Index/Mboga-digital",
+      "name": "insta-dojo",
+      "full": "Talent-Index/insta-dojo",
       "topics": [],
-      "track": null,
-      "isPrivate": true,
-      "commits_count": 3,
-      "contributors": [
-        {
-          "login": "lovable-dev[bot]",
-          "commits": 3
-        }
-      ],
-      "last_commit_at": "2025-10-25T13:00:32Z"
-    },
-    {
-      "name": "elite-clean-connect",
-      "full": "Talent-Index/elite-clean-connect",
-      "topics": [],
-      "track": null,
-      "isPrivate": true,
-      "commits_count": 2,
-      "contributors": [
-        {
-          "login": "lovable-dev[bot]",
-          "commits": 2
-        }
-      ],
-      "last_commit_at": "2025-10-25T13:25:23Z"
-    },
-    {
-      "name": "auto-agri-solutions",
-      "full": "Talent-Index/auto-agri-solutions",
-      "topics": [],
-      "track": null,
-      "isPrivate": true,
-      "commits_count": 3,
-      "contributors": [
-        {
-          "login": "lovable-dev[bot]",
-          "commits": 3
-        }
-      ],
-      "last_commit_at": "2025-10-25T13:34:40Z"
-    },
-    {
-      "name": "farm-youth-ai-chain",
-      "full": "Talent-Index/farm-youth-ai-chain",
-      "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 54416,
+        "JavaScript": 52989,
+        "Cairo": 9082,
+        "HTML": 379,
+        "Shell": 130,
+        "CSS": 59
+      },
       "isPrivate": false,
-      "commits_count": 2,
+      "commits_count": 6,
       "contributors": [
         {
-          "login": "lovable-dev[bot]",
-          "commits": 2
+          "login": "Prime-victor",
+          "commits": 6,
+          "total_contributions": 6
         }
       ],
-      "last_commit_at": "2025-10-25T13:02:55Z"
+      "last_commit_at": "2025-11-03T09:42:10Z",
+      "stars": 1,
+      "forks": 0,
+      "description": "Official organization fork of a digital asset platform. This repository  serves as the collaborative hub for community development, feature proposals,  security improvements, and ecosystem integrations. Original development maintained  by @prime-victor"
     },
     {
-      "name": "active-watcher",
-      "full": "Talent-Index/active-watcher",
+      "name": "usafikwacomrade-brand-buddy",
+      "full": "Talent-Index/usafikwacomrade-brand-buddy",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 181567,
+        "CSS": 4159,
+        "HTML": 1625,
+        "JavaScript": 846
+      },
       "isPrivate": true,
-      "commits_count": 2,
+      "commits_count": 6,
       "contributors": [
         {
           "login": "lovable-dev[bot]",
-          "commits": 2
+          "commits": 6,
+          "total_contributions": 6
         }
       ],
-      "last_commit_at": "2025-10-25T13:29:45Z"
+      "last_commit_at": "2025-10-25T14:12:31Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
-      "name": "premium-site-whisperer",
-      "full": "Talent-Index/premium-site-whisperer",
+      "name": "salonbook-pro",
+      "full": "Talent-Index/salonbook-pro",
       "topics": [],
-      "track": null,
-      "isPrivate": true,
-      "commits_count": 2,
-      "contributors": [
-        {
-          "login": "lovable-dev[bot]",
-          "commits": 2
-        }
-      ],
-      "last_commit_at": "2025-10-25T12:57:31Z"
-    },
-    {
-      "name": "phonetechnichianke",
-      "full": "Talent-Index/phonetechnichianke",
-      "topics": [],
-      "track": null,
-      "isPrivate": true,
-      "commits_count": 2,
-      "contributors": [
-        {
-          "login": "lovable-dev[bot]",
-          "commits": 2
-        }
-      ],
-      "last_commit_at": "2025-10-25T13:03:27Z"
-    },
-    {
-      "name": "drive-aid",
-      "full": "Talent-Index/drive-aid",
-      "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 214308,
+        "PLpgSQL": 4275,
+        "CSS": 3282,
+        "HTML": 1160,
+        "JavaScript": 846
+      },
       "isPrivate": true,
       "commits_count": 5,
       "contributors": [
         {
           "login": "lovable-dev[bot]",
-          "commits": 5
+          "commits": 5,
+          "total_contributions": 5
         }
       ],
-      "last_commit_at": "2025-10-25T13:20:28Z"
+      "last_commit_at": "2025-11-22T20:01:04Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
-      "name": "hub-auto-agro",
-      "full": "Talent-Index/hub-auto-agro",
+      "name": "campus-chain-connect",
+      "full": "Talent-Index/campus-chain-connect",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 206719,
+        "Solidity": 13674,
+        "CSS": 2951,
+        "HTML": 940,
+        "JavaScript": 846
+      },
       "isPrivate": true,
-      "commits_count": 2,
+      "commits_count": 5,
       "contributors": [
         {
           "login": "lovable-dev[bot]",
-          "commits": 2
+          "commits": 5,
+          "total_contributions": 5
         }
       ],
-      "last_commit_at": "2025-10-25T13:06:45Z"
+      "last_commit_at": "2025-11-21T22:57:07Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
-      "name": "beauty-locale-connect",
-      "full": "Talent-Index/beauty-locale-connect",
+      "name": "drive-aid",
+      "full": "Talent-Index/drive-aid",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 213315,
+        "CSS": 3073,
+        "HTML": 1317,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 5,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 5,
+          "total_contributions": 5
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:20:28Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "Chama_",
+      "full": "Talent-Index/Chama_",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 227280,
+        "PLpgSQL": 10082,
+        "CSS": 3055,
+        "HTML": 940,
+        "JavaScript": 846
+      },
+      "isPrivate": false,
+      "commits_count": 4,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 3,
+          "total_contributions": 3
+        },
+        {
+          "login": "xolanski",
+          "commits": 1,
+          "total_contributions": 1
+        }
+      ],
+      "last_commit_at": "2025-11-22T00:51:54Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "Certificate-Issuance-System",
+      "full": "Talent-Index/Certificate-Issuance-System",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 308761,
+        "Solidity": 170938,
+        "JavaScript": 9951,
+        "Shell": 7177,
+        "CSS": 3678
+      },
+      "isPrivate": false,
+      "commits_count": 4,
+      "contributors": [
+        {
+          "login": "SKitavi",
+          "commits": 4,
+          "total_contributions": 27
+        }
+      ],
+      "last_commit_at": "2025-10-27T21:13:01Z",
+      "stars": 5,
+      "forks": 8,
+      "description": "TEAM 13"
+    },
+    {
+      "name": "fuji-vote",
+      "full": "Talent-Index/fuji-vote",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 168479,
+        "CSS": 2287,
+        "HTML": 1014,
+        "JavaScript": 846
+      },
       "isPrivate": true,
       "commits_count": 3,
       "contributors": [
         {
           "login": "lovable-dev[bot]",
-          "commits": 3
+          "commits": 3,
+          "total_contributions": 3
         }
       ],
-      "last_commit_at": "2025-10-25T13:11:13Z"
+      "last_commit_at": "2025-11-21T22:25:38Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "friendly-hello",
+      "full": "Talent-Index/friendly-hello",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 166456,
+        "CSS": 3470,
+        "HTML": 940,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 3,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 3,
+          "total_contributions": 3
+        }
+      ],
+      "last_commit_at": "2025-11-21T20:35:20Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "avalanche-data-vault",
+      "full": "Talent-Index/avalanche-data-vault",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 219437,
+        "CSS": 3077,
+        "HTML": 1200,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 3,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 3,
+          "total_contributions": 3
+        }
+      ],
+      "last_commit_at": "2025-11-21T21:06:00Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "Mboga-digital",
+      "full": "Talent-Index/Mboga-digital",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 171199,
+        "CSS": 3130,
+        "HTML": 1120,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 3,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 3,
+          "total_contributions": 3
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:00:32Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "auto-agri-solutions",
+      "full": "Talent-Index/auto-agri-solutions",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 173222,
+        "CSS": 2740,
+        "HTML": 1165,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 3,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 3,
+          "total_contributions": 3
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:34:40Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "beauty-locale-connect",
+      "full": "Talent-Index/beauty-locale-connect",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 181939,
+        "CSS": 3636,
+        "HTML": 1141,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 3,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 3,
+          "total_contributions": 3
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:11:13Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "Kaboom",
+      "full": "Talent-Index/Kaboom",
+      "topics": [],
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 35135,
+        "Move": 15370,
+        "HTML": 9683,
+        "CSS": 763
+      },
+      "isPrivate": false,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "RafaelJohn9",
+          "commits": 2,
+          "total_contributions": 6
+        }
+      ],
+      "last_commit_at": "2025-11-10T19:14:33Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "calculator",
+      "full": "Talent-Index/calculator",
+      "topics": [],
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 22342,
+        "HTML": 11666,
+        "CSS": 10073
+      },
+      "isPrivate": false,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "Imma932",
+          "commits": 2,
+          "total_contributions": 2
+        }
+      ],
+      "last_commit_at": "2025-10-29T14:41:57Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "gemfinder-kenya",
+      "full": "Talent-Index/gemfinder-kenya",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 212544,
+        "CSS": 3324,
+        "HTML": 1315,
+        "JavaScript": 846,
+        "PLpgSQL": 619
+      },
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2,
+          "total_contributions": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T14:56:45Z",
+      "stars": 1,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "loveable-tribe-hub",
+      "full": "Talent-Index/loveable-tribe-hub",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 163659,
+        "CSS": 3781,
+        "HTML": 1181,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2,
+          "total_contributions": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:03:24Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "elite-clean-connect",
+      "full": "Talent-Index/elite-clean-connect",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 174451,
+        "CSS": 3761,
+        "HTML": 1233,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2,
+          "total_contributions": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:25:23Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "farm-youth-ai-chain",
+      "full": "Talent-Index/farm-youth-ai-chain",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 184344,
+        "CSS": 3997,
+        "HTML": 1459,
+        "JavaScript": 846
+      },
+      "isPrivate": false,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2,
+          "total_contributions": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:02:55Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "active-watcher",
+      "full": "Talent-Index/active-watcher",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 177878,
+        "CSS": 3610,
+        "HTML": 1107,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2,
+          "total_contributions": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:29:45Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "premium-site-whisperer",
+      "full": "Talent-Index/premium-site-whisperer",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 188660,
+        "CSS": 3426,
+        "HTML": 1411,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2,
+          "total_contributions": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T12:57:31Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "phonetechnichianke",
+      "full": "Talent-Index/phonetechnichianke",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 183357,
+        "CSS": 3569,
+        "HTML": 1063,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2,
+          "total_contributions": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:03:27Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "hub-auto-agro",
+      "full": "Talent-Index/hub-auto-agro",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 180053,
+        "CSS": 2972,
+        "HTML": 1275,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 2,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 2,
+          "total_contributions": 2
+        }
+      ],
+      "last_commit_at": "2025-10-25T13:06:45Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "kindred-mom-care",
       "full": "Talent-Index/kindred-mom-care",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 176285,
+        "CSS": 3375,
+        "HTML": 1222,
+        "JavaScript": 846
+      },
       "isPrivate": true,
       "commits_count": 2,
       "contributors": [
         {
           "login": "lovable-dev[bot]",
-          "commits": 2
+          "commits": 2,
+          "total_contributions": 2
         }
       ],
-      "last_commit_at": "2025-10-25T13:04:22Z"
+      "last_commit_at": "2025-10-25T13:04:22Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "kabarak-tech-nexus",
       "full": "Talent-Index/kabarak-tech-nexus",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 178117,
+        "CSS": 3830,
+        "HTML": 1149,
+        "JavaScript": 846
+      },
       "isPrivate": true,
       "commits_count": 2,
       "contributors": [
         {
           "login": "lovable-dev[bot]",
-          "commits": 2
+          "commits": 2,
+          "total_contributions": 2
         }
       ],
-      "last_commit_at": "2025-10-25T13:00:00Z"
+      "last_commit_at": "2025-10-25T13:00:00Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "Subnet-Lend",
+      "full": "Talent-Index/Subnet-Lend",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 196016,
+        "Solidity": 9991,
+        "CSS": 2879,
+        "HTML": 964,
+        "JavaScript": 878
+      },
+      "isPrivate": false,
+      "commits_count": 1,
+      "contributors": [
+        {
+          "login": "Hillan007",
+          "commits": 1,
+          "total_contributions": 1
+        }
+      ],
+      "last_commit_at": "2025-11-22T02:11:44Z",
+      "stars": 1,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "campus-crowd",
+      "full": "Talent-Index/campus-crowd",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 156775,
+        "CSS": 2964,
+        "HTML": 940,
+        "JavaScript": 846
+      },
+      "isPrivate": true,
+      "commits_count": 1,
+      "contributors": [
+        {
+          "login": "lovable-dev[bot]",
+          "commits": 1,
+          "total_contributions": 1
+        }
+      ],
+      "last_commit_at": "2025-11-21T20:41:22Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "juamsitu",
+      "full": "Talent-Index/juamsitu",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 215063,
+        "CSS": 4331,
+        "HTML": 1254,
+        "JavaScript": 846
+      },
+      "isPrivate": false,
+      "commits_count": 1,
+      "contributors": [
+        {
+          "login": "Aisha-Barasa",
+          "commits": 1,
+          "total_contributions": 1
+        }
+      ],
+      "last_commit_at": "2025-11-21T20:13:34Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "my_portfolio",
+      "full": "Talent-Index/my_portfolio",
+      "topics": [],
+      "track": "other",
+      "language": "CSS",
+      "languages": {
+        "CSS": 9107,
+        "HTML": 8188,
+        "JavaScript": 1514
+      },
+      "isPrivate": false,
+      "commits_count": 1,
+      "contributors": [
+        {
+          "login": "Imma932",
+          "commits": 1,
+          "total_contributions": 1
+        }
+      ],
+      "last_commit_at": "2025-10-29T13:48:48Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "memorabilia",
+      "full": "Talent-Index/memorabilia",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {},
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-11-22T19:32:57Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "Complexity of web3 wallets and transactions processes creates a high-friction hindering mass adoptiion of decentralized apps."
+    },
+    {
+      "name": "Crypto-Wallet-",
+      "full": "Talent-Index/Crypto-Wallet-",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {},
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-11-22T01:35:07Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "SecureGrad",
+      "full": "Talent-Index/SecureGrad",
+      "topics": [],
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {},
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-11-22T00:46:25Z",
+      "stars": 3,
+      "forks": 1,
+      "description": null
+    },
+    {
+      "name": "StableCoin-Project",
+      "full": "Talent-Index/StableCoin-Project",
+      "topics": [
+        "bankless",
+        "decentralized-finance",
+        "defi"
+      ],
+      "track": "fintech",
+      "language": "Solidity",
+      "languages": {
+        "Solidity": 49998
+      },
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-01-22T21:05:30Z",
+      "stars": 2,
+      "forks": 0,
+      "description": "This is a decentralized stable coin pegged to the US dollar offering an algorithmic approach to maintaining stability. Users can mint the DSC token using Bitcoin or Ethereum as collateral, ensuring transparency and decentralization."
+    },
+    {
+      "name": "event-vax",
+      "full": "Talent-Index/event-vax",
+      "topics": [],
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {},
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-11-21T10:43:52Z",
+      "stars": 1,
+      "forks": 1,
+      "description": null
+    },
+    {
+      "name": "NYUMBA_HUNT",
+      "full": "Talent-Index/NYUMBA_HUNT",
+      "topics": [],
+      "track": "other",
+      "language": "Move",
+      "languages": {
+        "Move": 433255,
+        "TypeScript": 297636,
+        "CSS": 4174,
+        "HTML": 1701,
+        "JavaScript": 846
+      },
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-01T05:55:14Z",
+      "stars": 2,
+      "forks": 0,
+      "description": " Nyumba Hunt is a modern, blockchain-integrated property rental platform designed specifically for the Kenyan market. Built with React, TypeScript, and Sui blockchain technology, it connects landlords and tenants through a seamless, secure, and user-friendly interface."
+    },
+    {
+      "name": "eventvax",
+      "full": "Talent-Index/eventvax",
+      "topics": [],
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {},
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-11-06T07:16:44Z",
+      "stars": 1,
+      "forks": 0,
+      "description": null
+    },
+    {
+      "name": "Mboga-safi",
+      "full": "Talent-Index/Mboga-safi",
+      "topics": [],
+      "track": "other",
+      "language": null,
+      "languages": {},
+      "isPrivate": false,
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-25T14:16:06Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "shop-connect-mpesa",
       "full": "Talent-Index/shop-connect-mpesa",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 193183,
+        "PLpgSQL": 5059,
+        "CSS": 2964,
+        "HTML": 908,
+        "JavaScript": 846
+      },
       "isPrivate": true,
-      "commits_count": 2,
-      "contributors": [
-        {
-          "login": "lovable-dev[bot]",
-          "commits": 2
-        }
-      ],
-      "last_commit_at": "2025-10-21T13:34:15Z"
+      "commits_count": 0,
+      "contributors": [],
+      "last_commit_at": "2025-10-21T14:04:07Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "avalanche-builder-hub",
       "full": "Talent-Index/avalanche-builder-hub",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 220306,
+        "PLpgSQL": 7630,
+        "CSS": 3227,
+        "HTML": 1220,
+        "JavaScript": 846
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-15T15:04:30Z"
+      "last_commit_at": "2025-10-15T15:04:30Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "BodaSave",
       "full": "Talent-Index/BodaSave",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 245145,
+        "JavaScript": 29587,
+        "Solidity": 20657,
+        "CSS": 2452,
+        "Makefile": 1805
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-14T12:14:45Z"
+      "last_commit_at": "2025-10-14T12:14:45Z",
+      "stars": 2,
+      "forks": 0,
+      "description": "Savings platform for bodaboda riders who acquired their bikes through loans which helps offset their loans through savings they make."
     },
     {
       "name": "ThriveAI",
       "full": "Talent-Index/ThriveAI",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "HTML",
+      "languages": {
+        "HTML": 2758
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-13T13:28:34Z"
+      "last_commit_at": "2025-10-13T13:28:34Z",
+      "stars": 1,
+      "forks": 0,
+      "description": "ThriveAI is an inclusive AI-powered support app offering compassionate mental health care, self-care tools, and connection to services for people living with HIV, STIs, depression, and more. It reduces stigma, fosters emotional resilience, and promotes holistic well-being for all."
     },
     {
       "name": "team1-dashboard",
       "full": "Talent-Index/team1-dashboard",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "HTML",
+      "languages": {
+        "HTML": 20653,
+        "JavaScript": 17594,
+        "Python": 8698,
+        "CSS": 3845
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-09-09T15:52:05Z"
+      "last_commit_at": "2025-11-16T03:22:30Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "A digital dashboard that tracks builder engagement"
     },
     {
       "name": "C-PESA",
       "full": "Talent-Index/C-PESA",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 12663,
+        "EJS": 8749,
+        "CSS": 1323
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-13T06:25:45Z"
+      "last_commit_at": "2025-10-13T06:25:45Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "An easy seamless way of buying and paying via AVAX with M-pesa"
     },
     {
       "name": "baiskeli-safari-kenya",
       "full": "Talent-Index/baiskeli-safari-kenya",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 210874,
+        "PLpgSQL": 4503,
+        "CSS": 3770,
+        "HTML": 1128,
+        "JavaScript": 846
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-11T17:33:23Z"
+      "last_commit_at": "2025-10-11T17:33:23Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "seed-truth-chain",
       "full": "Talent-Index/seed-truth-chain",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 202895,
+        "PLpgSQL": 5637,
+        "CSS": 3557,
+        "HTML": 1176,
+        "JavaScript": 846
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-11T05:36:17Z"
+      "last_commit_at": "2025-10-11T05:36:17Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Masinde-15",
       "full": "Talent-Index/Masinde-15",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-10T14:44:20Z"
+      "last_commit_at": "2025-10-10T14:44:20Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "HydroBrain",
       "full": "Talent-Index/HydroBrain",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 47564,
+        "C++": 6014,
+        "HTML": 357,
+        "CSS": 22
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-10T14:42:50Z"
+      "last_commit_at": "2025-10-10T14:42:50Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Avax7",
       "full": "Talent-Index/Avax7",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 204464,
+        "CSS": 3961,
+        "HTML": 1219,
+        "JavaScript": 846
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-10T14:23:28Z"
+      "last_commit_at": "2025-10-10T14:23:28Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "Open-source repository for Avalanche Team1 Kenya initiatives. Showcasing blockchain projects, campus connect programs, and developer tools to grow the Avalanche ecosystem in East Africa."
     },
     {
       "name": "lift-log-pro-13",
       "full": "Talent-Index/lift-log-pro-13",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 186715,
+        "CSS": 2571,
+        "HTML": 1375,
+        "JavaScript": 846
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-10T14:26:54Z"
+      "last_commit_at": "2025-10-10T14:26:54Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "uni-buzz-site",
       "full": "Talent-Index/uni-buzz-site",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 179565,
+        "CSS": 4032,
+        "HTML": 1341,
+        "JavaScript": 846
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-10T13:52:54Z"
+      "last_commit_at": "2025-10-10T13:52:54Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Mmust-grp-10",
       "full": "Talent-Index/Mmust-grp-10",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-10T13:52:32Z"
+      "last_commit_at": "2025-10-10T13:52:32Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Team5",
       "full": "Talent-Index/Team5",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-10T13:46:55Z"
+      "last_commit_at": "2025-10-10T13:46:55Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "Team5"
     },
     {
       "name": "name-galaxy",
       "full": "Talent-Index/name-galaxy",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 158177,
+        "CSS": 3448,
+        "HTML": 1060,
+        "JavaScript": 846
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-10T13:40:19Z"
+      "last_commit_at": "2025-10-10T13:40:19Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "seedChain",
       "full": "Talent-Index/seedChain",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-10T13:37:28Z"
+      "last_commit_at": "2025-10-10T13:37:28Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Echain",
       "full": "Talent-Index/Echain",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 1425583,
+        "JavaScript": 77589,
+        "Solidity": 69226,
+        "Shell": 62947,
+        "CSS": 10377
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-11-13T16:15:07Z"
+      "last_commit_at": "2025-11-13T16:15:07Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "secure-dev-academy",
       "full": "Talent-Index/secure-dev-academy",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 216153,
+        "CSS": 4325,
+        "HTML": 1264,
+        "JavaScript": 846
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-08T06:46:04Z"
+      "last_commit_at": "2025-10-08T06:46:04Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "kweli-chain",
       "full": "Talent-Index/kweli-chain",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 58010,
+        "CSS": 35270,
+        "HTML": 27666,
+        "Solidity": 1723
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-09-30T02:18:12Z"
+      "last_commit_at": "2025-09-30T02:18:12Z",
+      "stars": 1,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "fashion-spark-grid",
       "full": "Talent-Index/fashion-spark-grid",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 222502,
+        "CSS": 4404,
+        "HTML": 1217,
+        "JavaScript": 846
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-07T12:59:05Z"
+      "last_commit_at": "2025-10-07T12:59:05Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "KANDA-scarfold",
       "full": "Talent-Index/KANDA-scarfold",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 343535,
+        "Solidity": 4960,
+        "CSS": 4500,
+        "JavaScript": 3023
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-05T19:05:32Z"
+      "last_commit_at": "2025-10-05T19:05:32Z",
+      "stars": 3,
+      "forks": 4,
+      "description": null
     },
     {
       "name": "setiMVP",
       "full": "Talent-Index/setiMVP",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "Move",
+      "languages": {
+        "Move": 478063,
+        "TypeScript": 326573,
+        "CSS": 4383,
+        "HTML": 1522,
+        "JavaScript": 846
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-05T08:27:24Z"
+      "last_commit_at": "2025-10-05T08:27:24Z",
+      "stars": 0,
+      "forks": 3,
+      "description": null
     },
     {
       "name": "new-mini-app-quickstart",
       "full": "Talent-Index/new-mini-app-quickstart",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 11568,
+        "CSS": 6462,
+        "JavaScript": 584
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-02T18:38:44Z"
+      "last_commit_at": "2025-10-02T18:38:44Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "medipay",
       "full": "Talent-Index/medipay",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 590372,
+        "Move": 40497,
+        "Shell": 11288,
+        "PLpgSQL": 10532,
+        "CSS": 5272,
+        "HTML": 1862,
+        "JavaScript": 81
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-02T18:30:11Z"
+      "last_commit_at": "2025-10-02T18:30:11Z",
+      "stars": 0,
+      "forks": 2,
+      "description": null
     },
     {
       "name": "deploychain",
       "full": "Talent-Index/deploychain",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 213358,
+        "Go": 46967,
+        "CSS": 5927,
+        "HTML": 2934,
+        "JavaScript": 846,
+        "Makefile": 618,
+        "Dockerfile": 345
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-01T19:16:22Z"
+      "last_commit_at": "2025-10-01T19:16:22Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "uchaguzi",
       "full": "Talent-Index/uchaguzi",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 583961,
+        "Solidity": 21473,
+        "JavaScript": 2921,
+        "CSS": 2452
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-01T15:00:07Z"
+      "last_commit_at": "2025-10-01T15:00:07Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "Uchaguzi is a comprehensive, secure, and transparent decentralized governance platform designed to empower communities and organizations through collective decision-making. Built on the Ethereum blockchain and leveraging the Scaffold-ETH 2 framework."
     },
     {
       "name": "MeritBase",
       "full": "Talent-Index/MeritBase",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 226931,
+        "CSS": 1985,
+        "Nix": 1280,
+        "JavaScript": 135
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-09-30T20:56:07Z"
+      "last_commit_at": "2025-09-30T20:56:07Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "TEAM 15"
     },
     {
       "name": "Mshamba",
       "full": "Talent-Index/Mshamba",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "Move",
+      "languages": {
+        "Move": 426923,
+        "TypeScript": 240141,
+        "Solidity": 2972,
+        "JavaScript": 2934,
+        "CSS": 2455
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-10-01T16:04:34Z"
+      "last_commit_at": "2025-10-01T16:04:34Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "merit-base",
       "full": "Talent-Index/merit-base",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 226931,
+        "CSS": 1985,
+        "Nix": 1280,
+        "JavaScript": 135
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-09-30T22:28:29Z"
+      "last_commit_at": "2025-09-30T22:28:29Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "NewMeritbase",
       "full": "Talent-Index/NewMeritbase",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 226931,
+        "CSS": 1985,
+        "Nix": 1280,
+        "JavaScript": 135
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-09-30T22:25:08Z"
+      "last_commit_at": "2025-09-30T22:25:08Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "Corrected version of meritbase"
     },
     {
       "name": "EcoSui",
       "full": "Talent-Index/EcoSui",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "Move",
+      "languages": {
+        "Move": 529461,
+        "TypeScript": 65388,
+        "JavaScript": 1892,
+        "Shell": 1856,
+        "HTML": 884,
+        "CSS": 59
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-09-30T21:58:41Z"
+      "last_commit_at": "2025-09-30T21:58:41Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "land-registry",
       "full": "Talent-Index/land-registry",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 5464,
+        "Solidity": 4940
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-09-30T21:28:38Z"
+      "last_commit_at": "2025-09-30T21:28:38Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Meta-nexus",
       "full": "Talent-Index/Meta-nexus",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "HTML",
+      "languages": {
+        "HTML": 525046,
+        "CSS": 20254,
+        "JavaScript": 1444,
+        "Move": 5
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-09-30T16:33:41Z"
+      "last_commit_at": "2025-09-30T16:33:41Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "food-care-plus",
       "full": "Talent-Index/food-care-plus",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 453270,
+        "Solidity": 48381,
+        "Python": 19279,
+        "CSS": 4323,
+        "JavaScript": 2921
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-09-30T11:24:56Z"
+      "last_commit_at": "2025-09-30T11:24:56Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "keja-yangu",
       "full": "Talent-Index/keja-yangu",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 219091,
+        "CSS": 5107,
+        "HTML": 1580,
+        "JavaScript": 846
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-09-30T09:45:27Z"
+      "last_commit_at": "2025-09-30T09:45:27Z",
+      "stars": 1,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "lucky3",
       "full": "Talent-Index/lucky3",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 375226,
+        "Solidity": 8446,
+        "JavaScript": 3475,
+        "CSS": 2452
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-09-27T03:11:25Z"
+      "last_commit_at": "2025-09-27T03:11:25Z",
+      "stars": 1,
+      "forks": 0,
+      "description": "a simple decentralized betting game on the Base blockchain."
     },
     {
       "name": "SafeNest",
       "full": "Talent-Index/SafeNest",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 505891,
+        "Solidity": 143543,
+        "CSS": 4616,
+        "JavaScript": 2921
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-09-29T12:11:25Z"
+      "last_commit_at": "2025-09-29T12:11:25Z",
+      "stars": 1,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "clucko",
       "full": "Talent-Index/clucko",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 243087,
+        "JavaScript": 29587,
+        "Solidity": 19338,
+        "CSS": 2452,
+        "Makefile": 1805
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-09-27T03:21:32Z"
+      "last_commit_at": "2025-09-27T03:21:32Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "suiflow",
       "full": "Talent-Index/suiflow",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 115518,
+        "Move": 5209
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-09-27T02:51:11Z"
+      "last_commit_at": "2025-09-27T02:51:11Z",
+      "stars": 2,
+      "forks": 0,
+      "description": "No Apps, No Cash | Just Flow (ussd blockchain wallet)"
     },
     {
       "name": "KweliChain",
       "full": "Talent-Index/KweliChain",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 10688,
+        "HTML": 360,
+        "CSS": 22
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-09-27T01:52:20Z"
+      "last_commit_at": "2025-09-27T01:52:20Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "kanda",
       "full": "Talent-Index/kanda",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-09-27T00:00:56Z"
+      "last_commit_at": "2025-09-27T00:00:56Z",
+      "stars": 1,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "APY-Aggregaor",
       "full": "Talent-Index/APY-Aggregaor",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "Solidity",
+      "languages": {
+        "Solidity": 59336,
+        "TypeScript": 27213,
+        "CSS": 488,
+        "JavaScript": 81
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-07-20T13:59:32Z"
+      "last_commit_at": "2025-07-20T13:59:32Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "PledgR",
       "full": "Talent-Index/PledgR",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "Solidity",
+      "languages": {
+        "Solidity": 2975037,
+        "JavaScript": 1295448,
+        "Python": 167222,
+        "Ruby": 134153,
+        "Shell": 11196,
+        "TypeScript": 8240,
+        "CSS": 2809,
+        "Makefile": 1714,
+        "HTML": 1209
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-08-26T18:16:49Z"
+      "last_commit_at": "2025-08-26T18:16:49Z",
+      "stars": 0,
+      "forks": 1,
+      "description": "Creator Registry Platform: Empowering creators with true ownership and decentralized interaction."
     },
     {
       "name": "KweliVote",
       "full": "Talent-Index/KweliVote",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "Python",
+      "languages": {
+        "Python": 14064196,
+        "JavaScript": 785096,
+        "HTML": 211617,
+        "CSS": 126493,
+        "Solidity": 22269,
+        "PowerShell": 9033,
+        "Shell": 5904
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-08-23T11:31:06Z"
+      "last_commit_at": "2025-08-23T11:31:06Z",
+      "stars": 0,
+      "forks": 1,
+      "description": "A block-chain biometric voter identity management"
     },
     {
       "name": "Royalty-Music",
       "full": "Talent-Index/Royalty-Music",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 107665,
+        "CSS": 11955,
+        "Solidity": 10665,
+        "JavaScript": 474
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-08-15T09:34:19Z"
+      "last_commit_at": "2025-08-15T09:34:19Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "portfolio-starter-kit",
       "full": "Talent-Index/portfolio-starter-kit",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 16279,
+        "MDX": 9524,
+        "CSS": 2481,
+        "JavaScript": 72
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-08-06T15:53:21Z"
+      "last_commit_at": "2025-08-06T15:53:21Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "hela",
       "full": "Talent-Index/hela",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 349305,
+        "Rust": 22257,
+        "Python": 10903,
+        "CSS": 9193,
+        "JavaScript": 6532,
+        "HTML": 649
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-08-06T13:25:54Z"
+      "last_commit_at": "2025-08-06T13:25:54Z",
+      "stars": 1,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "create-issue-action",
       "full": "Talent-Index/create-issue-action",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 2086
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2024-04-26T02:40:31Z"
+      "last_commit_at": "2024-04-26T02:40:31Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "Another create an issue on GitHub action that strives to be as simple as possible... (The 10,000 GitHub Action on the Marketplace)"
     },
     {
       "name": "basic-calculator",
       "full": "Talent-Index/basic-calculator",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-08-01T22:29:12Z"
+      "last_commit_at": "2025-08-01T22:29:12Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "calculates using the four simple arthimetic operand"
     },
     {
       "name": "Docs",
       "full": "Talent-Index/Docs",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-07-28T15:27:58Z"
+      "last_commit_at": "2025-07-28T15:27:58Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "Feel free to use this template for benchmark.Ensure to use this or even a better version for your team projects"
     },
     {
       "name": "List-of-Projects",
       "full": "Talent-Index/List-of-Projects",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-07-28T10:54:25Z"
+      "last_commit_at": "2025-07-28T10:54:25Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "This is the list of all projects"
     },
     {
       "name": "chainrivals-AI-Smart-Contract-Debugger",
       "full": "Talent-Index/chainrivals-AI-Smart-Contract-Debugger",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 227193,
+        "CSS": 5098,
+        "JavaScript": 1393,
+        "Solidity": 1377,
+        "HTML": 1066
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-07-08T21:06:08Z"
+      "last_commit_at": "2025-07-08T21:06:08Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "Creating Browser-based AI Smart Contract Debugger as part of ChainRivals ecosystem "
     },
     {
       "name": "ChainRivals",
@@ -1072,668 +2468,1123 @@
         "smart-contracts-audit",
         "web3-gamified-platform"
       ],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 297119,
+        "Python": 76980,
+        "Solidity": 35965,
+        "Shell": 5893,
+        "Dockerfile": 4247,
+        "HTML": 3664,
+        "CSS": 3010
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-07-07T03:16:36Z"
+      "last_commit_at": "2025-07-07T03:16:36Z",
+      "stars": 0,
+      "forks": 0,
+      "description": " ChainRivals: a gamified smart contract competition platform focused on Web3, security, and developer engagement"
     },
     {
       "name": "Team---AI-Smart-Contract-Debugger-",
       "full": "Talent-Index/Team---AI-Smart-Contract-Debugger-",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-07-04T22:54:55Z"
+      "last_commit_at": "2025-07-04T22:54:55Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "hedera-explorer",
       "full": "Talent-Index/hedera-explorer",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 12911,
+        "CSS": 2095,
+        "HTML": 1721
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2024-12-18T20:53:34Z"
+      "last_commit_at": "2024-12-18T20:53:34Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "Hedera Explorer is a tool for interacting with and exploring the Hedera network."
     },
     {
       "name": "Tg_mini_app",
       "full": "Talent-Index/Tg_mini_app",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 7172,
+        "JavaScript": 4078,
+        "HTML": 367,
+        "CSS": 117
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-06-27T16:03:44Z"
+      "last_commit_at": "2025-06-27T16:03:44Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Team-10-NightOfCode-",
       "full": "Talent-Index/Team-10-NightOfCode-",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-06-20T21:48:02Z"
+      "last_commit_at": "2025-06-20T21:48:02Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Team-8-NightOfCode-",
       "full": "Talent-Index/Team-8-NightOfCode-",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-06-20T21:45:17Z"
+      "last_commit_at": "2025-06-20T21:45:17Z",
+      "stars": 0,
+      "forks": 1,
+      "description": null
     },
     {
       "name": "Team-6-NIghtOfCode-",
       "full": "Talent-Index/Team-6-NIghtOfCode-",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-06-20T21:39:59Z"
+      "last_commit_at": "2025-06-20T21:39:59Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Team-5-NightOfCode-",
       "full": "Talent-Index/Team-5-NightOfCode-",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-06-20T21:38:21Z"
+      "last_commit_at": "2025-06-20T21:38:21Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Team-4-NightOfCode-",
       "full": "Talent-Index/Team-4-NightOfCode-",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-06-20T21:36:07Z"
+      "last_commit_at": "2025-06-20T21:36:07Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Team-3-NightsOfCode-",
       "full": "Talent-Index/Team-3-NightsOfCode-",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-06-20T21:34:16Z"
+      "last_commit_at": "2025-06-20T21:34:16Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Team-2-NightOfCode-",
       "full": "Talent-Index/Team-2-NightOfCode-",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-06-20T21:32:20Z"
+      "last_commit_at": "2025-06-20T21:32:20Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Team-1-NightOfCode-",
       "full": "Talent-Index/Team-1-NightOfCode-",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-06-20T21:28:55Z"
+      "last_commit_at": "2025-06-20T21:28:55Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "avasend",
       "full": "Talent-Index/avasend",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 262197,
+        "Solidity": 39566,
+        "CSS": 4856,
+        "JavaScript": 363
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-05-17T10:05:20Z"
+      "last_commit_at": "2025-05-17T10:05:20Z",
+      "stars": 1,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Chain",
       "full": "Talent-Index/Chain",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "HTML",
+      "languages": {
+        "HTML": 496199,
+        "Python": 276013,
+        "Solidity": 15888,
+        "TypeScript": 9996,
+        "Shell": 268
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-06-11T10:31:28Z"
+      "last_commit_at": "2025-06-11T10:31:28Z",
+      "stars": 1,
+      "forks": 2,
+      "description": null
     },
     {
       "name": "Education-Access",
       "full": "Talent-Index/Education-Access",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-06-07T12:30:26Z"
+      "last_commit_at": "2025-06-07T12:30:26Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Identity-Access",
       "full": "Talent-Index/Identity-Access",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-06-07T12:28:09Z"
+      "last_commit_at": "2025-06-07T12:28:09Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Avachama",
       "full": "Talent-Index/Avachama",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-06-07T12:27:17Z"
+      "last_commit_at": "2025-06-07T12:27:17Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "Rotation saving group"
     },
     {
       "name": "Events-Ticketing",
       "full": "Talent-Index/Events-Ticketing",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-06-07T12:23:15Z"
+      "last_commit_at": "2025-06-07T12:23:15Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Phoenix-Protocol",
       "full": "Talent-Index/Phoenix-Protocol",
       "topics": [
+        "avalache",
         "cardano",
         "rollback",
         "smart-contracts",
-        "web3",
-        "avalache"
+        "web3"
       ],
-      "track": null,
+      "track": "blockchain",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 605484,
+        "JavaScript": 152242,
+        "Solidity": 49662,
+        "Haskell": 20554,
+        "Shell": 12031,
+        "CSS": 4134,
+        "HTML": 1755,
+        "PowerShell": 345
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-05-24T14:08:22Z"
+      "last_commit_at": "2025-05-24T14:08:22Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "A way for you Interact with smart contracts in a human-readable, intent-confirmed, and rollback-safe manner, preventing common transaction mishaps."
     },
     {
       "name": "Daobitat-frontend",
       "full": "Talent-Index/Daobitat-frontend",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 935912,
+        "Solidity": 5815,
+        "CSS": 4264,
+        "JavaScript": 4166,
+        "HTML": 2614
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-05-19T14:49:55Z"
+      "last_commit_at": "2025-05-19T14:49:55Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Event-Ticketing",
       "full": "Talent-Index/Event-Ticketing",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 155476,
+        "TypeScript": 18900,
+        "Solidity": 8086,
+        "CSS": 664,
+        "HTML": 366
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-05-18T07:59:24Z"
+      "last_commit_at": "2025-05-18T07:59:24Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Carbon-Corp",
       "full": "Talent-Index/Carbon-Corp",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 547250,
+        "Solidity": 9008,
+        "CSS": 4427,
+        "JavaScript": 1458
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-05-17T13:25:40Z"
+      "last_commit_at": "2025-05-17T13:25:40Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Daobitat-contracts",
       "full": "Talent-Index/Daobitat-contracts",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-05-17T11:22:37Z"
+      "last_commit_at": "2025-05-17T11:22:37Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "carlogix",
       "full": "Talent-Index/carlogix",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 243977,
+        "Solidity": 32259,
+        "JavaScript": 15906,
+        "CSS": 380
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-06-10T10:52:54Z"
+      "last_commit_at": "2025-06-10T10:52:54Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Micro-Lending-System",
       "full": "Talent-Index/Micro-Lending-System",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 122347,
+        "Solidity": 4836,
+        "HTML": 1618,
+        "CSS": 645
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-05-17T09:45:14Z"
+      "last_commit_at": "2025-05-17T09:45:14Z",
+      "stars": 1,
+      "forks": 0,
+      "description": "Team 20"
     },
     {
       "name": "Emktec-",
       "full": "Talent-Index/Emktec-",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-05-17T08:39:30Z"
+      "last_commit_at": "2025-05-17T08:39:30Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "Revenue generation through investment, trade, commissions, brokerage and sale of products "
     },
     {
       "name": "heritagechain-protocol",
       "full": "Talent-Index/heritagechain-protocol",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "Solidity",
+      "languages": {
+        "Solidity": 43174
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-05-17T08:24:06Z"
+      "last_commit_at": "2025-05-17T08:24:06Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Orion",
       "full": "Talent-Index/Orion",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 319175,
+        "CSS": 5263,
+        "Solidity": 2660,
+        "JavaScript": 2216
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-05-17T08:04:41Z"
+      "last_commit_at": "2025-05-17T08:04:41Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "A onchain solution on Avalanche for buying and selling NSE shares"
     },
     {
       "name": "plastic-soko",
       "full": "Talent-Index/plastic-soko",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 10057,
+        "Solidity": 1815,
+        "CSS": 1760,
+        "HTML": 361
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-05-16T22:29:14Z"
+      "last_commit_at": "2025-05-16T22:29:14Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "irungu",
       "full": "Talent-Index/irungu",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-03-24T20:15:23Z"
+      "last_commit_at": "2025-03-24T20:15:23Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "MyApplication",
       "full": "Talent-Index/MyApplication",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-03-24T17:53:52Z"
+      "last_commit_at": "2025-03-24T17:53:52Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Cell",
       "full": "Talent-Index/Cell",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-03-24T15:27:18Z"
+      "last_commit_at": "2025-03-24T15:27:18Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "J-an-john",
       "full": "Talent-Index/J-an-john",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-03-24T15:27:07Z"
+      "last_commit_at": "2025-03-24T15:27:07Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "unfiled",
       "full": "Talent-Index/unfiled",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-03-24T15:25:50Z"
+      "last_commit_at": "2025-03-24T15:25:50Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "FarmTrace",
       "full": "Talent-Index/FarmTrace",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-02-13T11:07:50Z"
+      "last_commit_at": "2025-02-13T11:07:50Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "JuliusMaaTech",
       "full": "Talent-Index/JuliusMaaTech",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-03-24T15:24:37Z"
+      "last_commit_at": "2025-03-24T15:24:37Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "BRIAN",
       "full": "Talent-Index/BRIAN",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-03-24T15:23:27Z"
+      "last_commit_at": "2025-03-24T15:23:27Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "DigiMart",
       "full": "Talent-Index/DigiMart",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-03-24T15:23:27Z"
+      "last_commit_at": "2025-03-24T15:23:27Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "wisly",
       "full": "Talent-Index/wisly",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-03-24T15:22:37Z"
+      "last_commit_at": "2025-03-24T15:22:37Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Imageclassification-",
       "full": "Talent-Index/Imageclassification-",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-03-24T15:20:37Z"
+      "last_commit_at": "2025-03-24T15:20:37Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Snow",
       "full": "Talent-Index/Snow",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-03-24T15:17:23Z"
+      "last_commit_at": "2025-03-24T15:17:23Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Gitonga",
       "full": "Talent-Index/Gitonga",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-03-24T15:15:36Z"
+      "last_commit_at": "2025-03-24T15:15:36Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "app1",
       "full": "Talent-Index/app1",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-03-24T15:15:21Z"
+      "last_commit_at": "2025-03-24T15:15:21Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Projecthosisalama",
       "full": "Talent-Index/Projecthosisalama",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-03-24T15:14:38Z"
+      "last_commit_at": "2025-03-24T15:14:38Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "paul",
       "full": "Talent-Index/paul",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-03-24T15:10:40Z"
+      "last_commit_at": "2025-03-24T15:10:40Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "GenGram",
       "full": "Talent-Index/GenGram",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-03-24T15:09:15Z"
+      "last_commit_at": "2025-03-24T15:09:15Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "GRAVAX",
       "full": "Talent-Index/GRAVAX",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-02-01T08:40:03Z"
+      "last_commit_at": "2025-02-01T08:40:03Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "Gravax is focused on providing Environmental Solutions using Blockchain technology.It will provide a real world asset that will be based on Tokenized Environmental Efforts."
     },
     {
       "name": "Token-Contract-for-Digital-Assets",
       "full": "Talent-Index/Token-Contract-for-Digital-Assets",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 9823,
+        "Solidity": 4089,
+        "CSS": 3600,
+        "HTML": 1569
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-02-01T12:16:29Z"
+      "last_commit_at": "2025-02-01T12:16:29Z",
+      "stars": 1,
+      "forks": 3,
+      "description": "Build an ERC-20 token for issuing, transferring, and tracking balances."
     },
     {
       "name": "Lottery-DAO",
       "full": "Talent-Index/Lottery-DAO",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 69052,
+        "CSS": 38313,
+        "Solidity": 10287,
+        "HTML": 360
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-02-08T17:52:43Z"
-    },
-    {
-      "name": "StableCoin-Project",
-      "full": "Talent-Index/StableCoin-Project",
-      "topics": [
-        "bankless",
-        "decentralized-finance",
-        "defi"
-      ],
-      "track": null,
-      "isPrivate": false,
-      "commits_count": 0,
-      "contributors": [],
-      "last_commit_at": "2025-01-22T21:05:30Z"
+      "last_commit_at": "2025-02-08T17:52:43Z",
+      "stars": 3,
+      "forks": 1,
+      "description": "Team 22"
     },
     {
       "name": "Crowdfunding-team-5",
       "full": "Talent-Index/Crowdfunding-team-5",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "Solidity",
+      "languages": {
+        "Solidity": 7768,
+        "JavaScript": 6002,
+        "HTML": 1536,
+        "CSS": 642
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-01-21T11:27:22Z"
+      "last_commit_at": "2025-01-21T11:27:22Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "Crowdfunding Platform Real-World Use Case: Facilitate transparent fundraising for projects. Description: Manage crowdfunding campaigns with automatic refund mechanisms. Features: \u25cf Set fundraising goals and deadlines. \u25cf Collect contributions from supporters. \u25cf Refund if the goal is unmet."
     },
     {
       "name": "jengawize",
       "full": "Talent-Index/jengawize",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 6518,
+        "Solidity": 4857,
+        "JavaScript": 990,
+        "HTML": 363,
+        "CSS": 59
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-02-01T10:09:22Z"
+      "last_commit_at": "2025-02-01T10:09:22Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "Jengawize ver 1d"
     },
     {
       "name": "Freelancer_Payment_Escrow",
       "full": "Talent-Index/Freelancer_Payment_Escrow",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "Python",
+      "languages": {
+        "Python": 9591998,
+        "HTML": 200232,
+        "JavaScript": 146426,
+        "CSS": 122602,
+        "Solidity": 11018,
+        "PowerShell": 8834,
+        "Shell": 3660
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-02-01T09:04:48Z"
+      "last_commit_at": "2025-02-01T09:04:48Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "A smartcontract powered platform that automatically pays freelancers based on the percentage of test cases passed testcases"
     },
     {
       "name": "GreenXchange",
       "full": "Talent-Index/GreenXchange",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 28095,
+        "HTML": 11343,
+        "CSS": 4096,
+        "Solidity": 1096
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-02-01T09:08:44Z"
+      "last_commit_at": "2025-02-01T09:08:44Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Rock-Paper-Scissors-Game",
       "full": "Talent-Index/Rock-Paper-Scissors-Game",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 2062,
+        "Solidity": 1661,
+        "Shell": 143
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-01-31T13:46:28Z"
+      "last_commit_at": "2025-01-31T13:46:28Z",
+      "stars": 1,
+      "forks": 2,
+      "description": "Group 8"
     },
     {
       "name": "Subscription-Management-System",
       "full": "Talent-Index/Subscription-Management-System",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 66778,
+        "CSS": 24129,
+        "Solidity": 2647,
+        "HTML": 1721
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-01-31T13:20:50Z"
+      "last_commit_at": "2025-01-31T13:20:50Z",
+      "stars": 3,
+      "forks": 3,
+      "description": "Group 17"
     },
     {
       "name": "Time-Locked-Savings-Contract",
       "full": "Talent-Index/Time-Locked-Savings-Contract",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 11186177,
+        "TypeScript": 78350,
+        "Python": 7905,
+        "Solidity": 3485,
+        "CSS": 3293,
+        "HTML": 467
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-01-31T10:22:49Z"
+      "last_commit_at": "2025-01-31T10:22:49Z",
+      "stars": 0,
+      "forks": 5,
+      "description": "A savings contract where users deposit funds and withdraw only after the lock period."
     },
     {
       "name": "Charity-Fund",
       "full": "Talent-Index/Charity-Fund",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 218948,
+        "HTML": 361,
+        "CSS": 58
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-01-20T07:10:04Z"
+      "last_commit_at": "2025-01-20T07:10:04Z",
+      "stars": 0,
+      "forks": 1,
+      "description": null
     },
     {
       "name": "Loyalty-Points-Platform",
       "full": "Talent-Index/Loyalty-Points-Platform",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "Solidity",
+      "languages": {
+        "Solidity": 227441,
+        "TypeScript": 3518,
+        "JavaScript": 2011
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-01-18T19:05:34Z"
+      "last_commit_at": "2025-01-18T19:05:34Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "CrowdFunding-Group19",
       "full": "Talent-Index/CrowdFunding-Group19",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "Solidity",
+      "languages": {
+        "Solidity": 2127
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-01-17T18:39:51Z"
+      "last_commit_at": "2025-01-17T18:39:51Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     },
     {
       "name": "Rental-Contract-Agreement",
       "full": "Talent-Index/Rental-Contract-Agreement",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 17021,
+        "Solidity": 1793,
+        "CSS": 949,
+        "HTML": 361
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-01-15T20:09:12Z"
+      "last_commit_at": "2025-01-15T20:09:12Z",
+      "stars": 1,
+      "forks": 1,
+      "description": "Binary Breakers"
     },
     {
       "name": "demo-repository",
       "full": "Talent-Index/demo-repository",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "HTML",
+      "languages": {
+        "HTML": 64
+      },
       "isPrivate": true,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-01-10T10:22:43Z"
+      "last_commit_at": "2025-01-10T10:22:43Z",
+      "stars": 0,
+      "forks": 0,
+      "description": "A code repository designed to show the best GitHub has to offer."
     },
     {
       "name": "Avalanche-L1-Days",
       "full": "Talent-Index/Avalanche-L1-Days",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-01-09T09:40:03Z"
+      "last_commit_at": "2025-01-09T09:40:03Z",
+      "stars": 2,
+      "forks": 23,
+      "description": null
     },
     {
       "name": "GiftRegistry",
       "full": "Talent-Index/GiftRegistry",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": "Solidity",
+      "languages": {
+        "Solidity": 2393
+      },
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-01-08T09:51:47Z"
+      "last_commit_at": "2025-01-08T09:51:47Z",
+      "stars": 1,
+      "forks": 1,
+      "description": null
     },
     {
       "name": "skill-badge-system",
       "full": "Talent-Index/skill-badge-system",
       "topics": [],
-      "track": null,
+      "track": "other",
+      "language": null,
+      "languages": {},
       "isPrivate": false,
       "commits_count": 0,
       "contributors": [],
-      "last_commit_at": "2025-01-04T10:57:47Z"
+      "last_commit_at": "2025-01-04T10:57:47Z",
+      "stars": 0,
+      "forks": 0,
+      "description": null
     }
   ],
   "leaderboards": {
     "top_repos_30d": [
       {
         "repo": "FractionHome",
-        "commits": 90
+        "commits": 84
+      },
+      {
+        "repo": "avalanche-spark-launch",
+        "commits": 65
       },
       {
         "repo": "etherpets",
@@ -1745,93 +3596,174 @@
       },
       {
         "repo": "flapi",
-        "commits": 20
+        "commits": 21
       },
       {
         "repo": "flappy-haunt-dojo",
         "commits": 17
       },
       {
-        "repo": "memorabilia",
-        "commits": 13
+        "repo": "DataScience_With_Willington_Juma",
+        "commits": 15
+      },
+      {
+        "repo": "fund-flow",
+        "commits": 14
       },
       {
         "repo": "tembeabtc-journeys",
         "commits": 11
       },
       {
+        "repo": "campus-crowd-fund",
+        "commits": 10
+      },
+      {
         "repo": "grow-science-fresh-shop",
         "commits": 10
       },
       {
+        "repo": "zen-retail-aid",
+        "commits": 9
+      },
+      {
+        "repo": "eventpass-pro",
+        "commits": 7
+      },
+      {
         "repo": "gender-fair-quest",
-        "commits": 10
+        "commits": 6
       },
       {
         "repo": "insta-dojo",
         "commits": 6
+      },
+      {
+        "repo": "usafikwacomrade-brand-buddy",
+        "commits": 6
+      },
+      {
+        "repo": "salonbook-pro",
+        "commits": 5
+      },
+      {
+        "repo": "campus-chain-connect",
+        "commits": 5
+      },
+      {
+        "repo": "drive-aid",
+        "commits": 5
+      },
+      {
+        "repo": "Chama_",
+        "commits": 4
       }
     ],
     "top_contributors_30d": [
       {
         "login": "lovable-dev[bot]",
-        "commits": 99
+        "commits": 147,
+        "repos_count": 31
+      },
+      {
+        "login": "kla-x",
+        "commits": 58,
+        "repos_count": 1
       },
       {
         "login": "dcccalvin",
-        "commits": 54
+        "commits": 53,
+        "repos_count": 1
       },
       {
         "login": "SKitavi",
-        "commits": 29
+        "commits": 29,
+        "repos_count": 3
       },
       {
         "login": "Edwin420s",
-        "commits": 28
+        "commits": 28,
+        "repos_count": 1
       },
       {
         "login": "RafaelJohn9",
-        "commits": 22
+        "commits": 14,
+        "repos_count": 2
+      },
+      {
+        "login": "samrato",
+        "commits": 14,
+        "repos_count": 1
       },
       {
         "login": "Ja11ly",
-        "commits": 12
-      },
-      {
-        "login": "mwihoti",
-        "commits": 10
+        "commits": 10,
+        "repos_count": 1
       },
       {
         "login": "IanoNjuguna",
-        "commits": 8
+        "commits": 9,
+        "repos_count": 1
       },
       {
-        "login": "mokayaj857",
-        "commits": 7
+        "login": "rick868",
+        "commits": 7,
+        "repos_count": 1
+      },
+      {
+        "login": "Stella-055",
+        "commits": 6,
+        "repos_count": 1
       },
       {
         "login": "Prime-victor",
-        "commits": 6
+        "commits": 6,
+        "repos_count": 1
       },
       {
-        "login": "kronosapiens",
-        "commits": 4
+        "login": "FaizaSuraw",
+        "commits": 5,
+        "repos_count": 1
       },
       {
         "login": "SherylNyawira",
-        "commits": 4
+        "commits": 4,
+        "repos_count": 1
       },
       {
-        "login": "petermaina002-byte",
-        "commits": 3
+        "login": "kronosapiens",
+        "commits": 4,
+        "repos_count": 1
+      },
+      {
+        "login": "34ERAT",
+        "commits": 3,
+        "repos_count": 1
       },
       {
         "login": "Imma932",
-        "commits": 3
+        "commits": 3,
+        "repos_count": 2
       },
       {
-        "login": "vulimoemmanuel0-code",
-        "commits": 1
+        "login": "Hillan007",
+        "commits": 1,
+        "repos_count": 1
+      },
+      {
+        "login": "xolanski",
+        "commits": 1,
+        "repos_count": 1
+      },
+      {
+        "login": "Aisha-Barasa",
+        "commits": 1,
+        "repos_count": 1
+      },
+      {
+        "login": "omangakevin",
+        "commits": 1,
+        "repos_count": 1
       }
     ]
   }

@@ -10,12 +10,33 @@
 
 ---
 
+## 🎉 NEW: Enhanced Data Collection (v2.1.0)
+
+**All requested features have been implemented!**
+
+### ✅ What's New
+1. **Detailed Language Breakdown** - Now shows Solidity, Rust, and ALL languages with bytes of code
+2. **Track Mapping from GitHub** - Auto-detects tracks (blockchain, fintech, gaming, AI) from topics
+3. **Complete Contributor Lists** - All contributors tracked with accurate commit counts
+4. **Developer Density** - Organization member count now displayed
+5. **Accurate Repo Count** - Fixed: Now shows 168+ repos (was 152)
+
+### 🚀 Quick Start with Enhanced Sync
+```bash
+cd backend
+python enhanced_sync.py  # New comprehensive sync script
+```
+
+**See [`IMPLEMENTATION_COMPLETE.md`](IMPLEMENTATION_COMPLETE.md) for full details.**
+
+---
+
 ## ✨ Features
 
 ### 📊 **Data Visualization**
-- Interactive language distribution chart (doughnut)
+- Interactive language distribution chart (doughnut) - **Now shows Solidity, Rust, etc.** ✨
 - Activity timeline chart (bar chart)
-- Real-time statistics cards
+- Real-time statistics cards - **Now includes org member count** ✨
 - County-based heatmap (47 counties)
 
 ### 🔍 **Advanced Filtering**
@@ -91,18 +112,29 @@
 
 ## 📊 Data Collection
 
-### Sync GitHub Data
+### Enhanced Sync (Recommended) ✨
+
+```bash
+cd backend
+python enhanced_sync.py
+```
+
+This will:
+- Fetch **ALL** repositories (168+, not just 152)
+- Collect **complete language breakdown** (Solidity, Rust, etc.)
+- Auto-detect **tracks** from GitHub topics
+- Fetch **all contributors** with accurate counts
+- Get **organization member count**
+- Generate enhanced `site/stats.json`
+
+### Legacy Sync (Still Works)
 
 ```bash
 cd backend
 python3 sync_data.py
 ```
 
-This will:
-- Fetch all repositories from the Talent-Index organization
-- Collect contributor statistics
-- Calculate commit counts
-- Generate `site/stats.json`
+**Note:** Use `enhanced_sync.py` for the new features!
 
 ### Automated Updates
 
@@ -277,10 +309,33 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
+## 📚 Documentation
+
+### Quick Links
+- **[IMPLEMENTATION_COMPLETE.md](IMPLEMENTATION_COMPLETE.md)** - ✅ All features implemented
+- **[QUICK_START.md](QUICK_START.md)** - Getting started guide
+- **[ENHANCEMENTS.md](ENHANCEMENTS.md)** - Technical documentation
+- **[BEFORE_AFTER.md](BEFORE_AFTER.md)** - What changed
+- **[backend/USAGE_EXAMPLE.md](backend/USAGE_EXAMPLE.md)** - Code examples
+
+### What's New in v2.1.0
+1. ✅ **Language Detection** - Solidity, Rust, and all languages tracked
+2. ✅ **Track Mapping** - Auto-detected from GitHub topics
+3. ✅ **Complete Contributors** - All contributors with accurate counts
+4. ✅ **Org Members** - Developer density metric added
+5. ✅ **Accurate Counts** - 168+ repos (was 152)
+
+---
+
 ## 🎯 Roadmap
 
-### Current Version (v2.0.0)
+### Current Version (v2.1.0) ✨
 - ✅ All core features implemented
+- ✅ Enhanced data collection
+- ✅ Language breakdown (Solidity, Rust, etc.)
+- ✅ Track mapping from GitHub
+- ✅ Complete contributor tracking
+- ✅ Organization member count
 - ✅ Mobile responsive
 - ✅ County mapping
 - ✅ Automated sync

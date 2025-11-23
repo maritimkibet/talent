@@ -24,14 +24,14 @@ jobs:
           cd backend
           pip install -r requirements.txt
       
-      - name: Run data sync
+      - name: Run enhanced data sync
         env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
-          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+          ORG_NAME: Talent-Index
         run: |
           cd backend
-          python automated_sync.py
+          python enhanced_sync.py
       
       - name: Commit updated stats
         run: |
