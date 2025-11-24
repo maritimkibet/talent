@@ -63,6 +63,11 @@ async function loadData() {
     displayRepositories(filteredData);
     displayContributors();
     
+    // Initialize WOW features
+    if (typeof initializeWowFeatures === 'function') {
+      initializeWowFeatures(allData);
+    }
+    
     // Update last updated time
     const lastUpdated = new Date(allData.generated_at);
     document.getElementById('last-updated').textContent = lastUpdated.toLocaleString();
@@ -125,6 +130,24 @@ function updateQuickStats() {
   const orgMembersEl = document.getElementById('org-members');
   if (orgMembersEl) {
     orgMembersEl.textContent = formatNumber(orgMembers);
+  }
+  
+  // Update hero stats
+  const heroRepos = document.getElementById('hero-repos');
+  const heroContributors = document.getElementById('hero-contributors');
+  const heroCommits = document.getElementById('hero-commits');
+  
+  if (heroRepos) {
+    heroRepos.setAttribute('data-count', totalRepos);
+    heroRepos.textContent = formatNumber(totalRepos);
+  }
+  if (heroContributors) {
+    heroContributors.setAttribute('data-count', allContributors.size);
+    heroContributors.textContent = formatNumber(allContributors.size);
+  }
+  if (heroCommits) {
+    heroCommits.setAttribute('data-count', totalCommits);
+    heroCommits.textContent = formatNumber(totalCommits);
   }
 }
 
@@ -327,6 +350,9 @@ function applyFilters() {
     case 'contributors':
       filteredData.sort((a, b) => (b.contributors?.length || 0) - (a.contributors?.length || 0));
       break;
+    case 'stars':
+      filteredData.sort((a, b) => (b.stars || 0) - (a.stars || 0));
+      break;
   }
   
   // Update results count
@@ -350,7 +376,7 @@ function displayRepositories(repos) {
   const tbody = document.getElementById('repos-table');
   
   if (!repos || repos.length === 0) {
-    tbody.innerHTML = '<tr><td colspan="7" class="loading">No repositories found</td></tr>';
+    tbody.innerHTML = '<tr><td colspan="8" class="loading">No repositories found</td></tr>';
     return;
   }
   
@@ -378,10 +404,17 @@ function displayRepositories(repos) {
         <td>${repo.track || 'other'}</td>
         <td>${formatNumber(repo.commits_count || 0)}</td>
         <td>${topContributors}${moreText}</td>
+        <td>⭐ ${repo.stars || 0}</td>
         <td>${formatDate(repo.last_commit_at)}</td>
       </tr>
     `;
   }).join('');
+  
+  // Update cards view if visible
+  const cardsView = document.getElementById('cards-view');
+  if (cardsView && cardsView.style.display !== 'none' && typeof RepositoryCardsView !== 'undefined') {
+    new RepositoryCardsView('cards-view', repos);
+  }
 }
 
 function displayContributors() {
@@ -468,12 +501,16 @@ function exportToPDF() {
 
 function setupTheme() {
   const themeToggle = document.getElementById('theme-toggle');
-  const themeIcon = document.getElementById('theme-icon');
   
-  function updateTheme() {
+  function updateTheme(animate = false) {
     const isLight = document.body.classList.contains('light-theme');
-    themeIcon.textContent = isLight ? '☀️' : '🌙';
     localStorage.setItem('theme', isLight ? 'light' : 'dark');
+    
+    // Add animation class
+    if (animate) {
+      themeToggle.classList.add('toggling');
+      setTimeout(() => themeToggle.classList.remove('toggling'), 500);
+    }
     
     // Update charts
     if (charts.language) {
@@ -493,7 +530,7 @@ function setupTheme() {
   
   themeToggle.addEventListener('click', () => {
     document.body.classList.toggle('light-theme');
-    updateTheme();
+    updateTheme(true);
   });
   
   // Load saved theme
@@ -501,7 +538,7 @@ function setupTheme() {
   if (savedTheme === 'light') {
     document.body.classList.add('light-theme');
   }
-  updateTheme();
+  updateTheme(false);
 }
 
 // ===== COUNTY MAP INTEGRATION =====
@@ -638,8 +675,8 @@ function showReposModal() {
       ${repos.map(repo => `
         <li class="modal-list-item">
           <div>
-            <a href="https://github.com/${repo.full}" target="_blank">${repo.name}</a>
-            <div style="font-size: 12px; color: var(--text-secondary); margin-top: 4px;">
+            <a href="https://github.com/${repo.full}" target="_blank"><strong>${repo.name}</strong></a>
+            <div style="font-size: 13px; color: var(--text-secondary); margin-top: 6px;">
               ${repo.language || 'No language'} • ${repo.commits_count || 0} commits
             </div>
           </div>
@@ -647,14 +684,14 @@ function showReposModal() {
         </li>
       `).join('')}
     </ul>
-    <p style="margin-top: 16px; text-align: center;">
-      <a href="https://github.com/orgs/Talent-Index/repositories" target="_blank" style="color: var(--accent-color);">
+    <p style="margin-top: 20px; text-align: center; padding-top: 20px; border-top: 1px solid var(--border-light);">
+      <a href="https://github.com/orgs/Talent-Index/repositories" target="_blank" style="color: var(--accent); font-weight: 500;">
         View all ${allData.repos_total} repositories on GitHub →
       </a>
     </p>
   `;
   
-  openModal('📚 All Repositories', content);
+  openModal('All Repositories', content);
 }
 
 function showContributorsModal() {
@@ -666,31 +703,31 @@ function showContributorsModal() {
     <ul class="modal-list">
       ${contributors.map((contrib, index) => `
         <li class="modal-list-item">
-          <div style="display: flex; align-items: center; gap: 12px;">
-            <span style="font-weight: bold; color: var(--text-secondary);">#${index + 1}</span>
+          <div style="display: flex; align-items: center; gap: 16px; flex: 1;">
+            <span style="font-weight: 600; color: var(--text-secondary); min-width: 30px;">#${index + 1}</span>
             <img src="https://github.com/${contrib.login}.png" 
                  alt="${contrib.login}" 
-                 style="width: 32px; height: 32px; border-radius: 50%;"
+                 style="width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--border-light);"
                  onerror="this.style.display='none'">
-            <a href="https://github.com/${contrib.login}" target="_blank">${contrib.login}</a>
+            <a href="https://github.com/${contrib.login}" target="_blank"><strong>${contrib.login}</strong></a>
           </div>
           <div style="text-align: right;">
             <div class="badge">${contrib.commits} commits</div>
-            <div style="font-size: 11px; color: var(--text-secondary); margin-top: 4px;">
+            <div style="font-size: 12px; color: var(--text-secondary); margin-top: 6px;">
               ${contrib.repos_count || 0} repos
             </div>
           </div>
         </li>
       `).join('')}
     </ul>
-    <p style="margin-top: 16px; text-align: center;">
-      <a href="https://github.com/orgs/Talent-Index/people" target="_blank" style="color: var(--accent-color);">
+    <p style="margin-top: 20px; text-align: center; padding-top: 20px; border-top: 1px solid var(--border-light);">
+      <a href="https://github.com/orgs/Talent-Index/people" target="_blank" style="color: var(--accent); font-weight: 500;">
         View all contributors on GitHub →
       </a>
     </p>
   `;
   
-  openModal('👥 Active Contributors', content);
+  openModal('Active Contributors', content);
 }
 
 function showCommitsModal() {
@@ -700,14 +737,14 @@ function showCommitsModal() {
   const totalCommits = allData.total_commits || 0;
   
   const content = `
-    <p>Total commits in the last 30 days: <strong>${formatNumber(totalCommits)}</strong></p>
-    <h3 style="margin-top: 24px; margin-bottom: 12px; color: var(--text-primary);">Top Repositories by Commits</h3>
+    <p style="font-size: 16px;">Total commits in the last 30 days: <strong style="color: var(--accent);">${formatNumber(totalCommits)}</strong></p>
+    <h3 style="margin-top: 28px; margin-bottom: 16px; color: var(--text-primary); font-size: 18px; font-weight: 600;">Top Repositories by Commits</h3>
     <ul class="modal-list">
       ${topRepos.map((repo, index) => `
         <li class="modal-list-item">
-          <div>
-            <span style="font-weight: bold; color: var(--text-secondary); margin-right: 8px;">#${index + 1}</span>
-            <a href="https://github.com/Talent-Index/${repo.repo}" target="_blank">${repo.repo}</a>
+          <div style="display: flex; align-items: center; gap: 12px;">
+            <span style="font-weight: 600; color: var(--text-secondary); min-width: 30px;">#${index + 1}</span>
+            <a href="https://github.com/Talent-Index/${repo.repo}" target="_blank"><strong>${repo.repo}</strong></a>
           </div>
           <span class="badge">${repo.commits} commits</span>
         </li>
@@ -715,7 +752,7 @@ function showCommitsModal() {
     </ul>
   `;
   
-  openModal('💻 Commit Activity', content);
+  openModal('Commit Activity', content);
 }
 
 function showActiveProjectsModal() {
@@ -732,8 +769,8 @@ function showActiveProjectsModal() {
       ${activeRepos.map(repo => `
         <li class="modal-list-item">
           <div>
-            <a href="https://github.com/${repo.full}" target="_blank">${repo.name}</a>
-            <div style="font-size: 12px; color: var(--text-secondary); margin-top: 4px;">
+            <a href="https://github.com/${repo.full}" target="_blank"><strong>${repo.name}</strong></a>
+            <div style="font-size: 13px; color: var(--text-secondary); margin-top: 6px;">
               ${repo.contributors?.length || 0} contributors • Last: ${formatDate(repo.last_commit_at)}
             </div>
           </div>
@@ -743,7 +780,7 @@ function showActiveProjectsModal() {
     </ul>
   `;
   
-  openModal('🚀 Active Projects (30d)', content);
+  openModal('Active Projects (30 days)', content);
 }
 
 function showLanguagesModal() {
@@ -759,14 +796,14 @@ function showLanguagesModal() {
       ${sortedLangs.map(([lang, stats]) => `
         <div class="modal-grid-item">
           <div class="lang-name">${lang}</div>
-          <div class="lang-count">${stats.repos} repos</div>
-          <div class="lang-count">${(stats.bytes / 1024).toFixed(1)} KB</div>
+          <div class="lang-count">${stats.repos} repositories</div>
+          <div class="lang-count">${(stats.bytes / 1024).toFixed(1)} KB code</div>
         </div>
       `).join('')}
     </div>
   `;
   
-  openModal('⭐ All Languages', content);
+  openModal('All Languages', content);
 }
 
 function showOrgMembersModal() {
@@ -775,18 +812,18 @@ function showOrgMembersModal() {
   const memberCount = allData.org_members || 0;
   
   const content = `
-    <p>Total organization members: <strong>${formatNumber(memberCount)}</strong></p>
-    <p style="margin-top: 16px;">This represents the developer density of the Talent Index community.</p>
-    <div style="margin-top: 24px; padding: 20px; background: var(--bg-tertiary); border-radius: 8px; text-align: center;">
-      <p style="margin-bottom: 16px;">View all members and their contributions on GitHub:</p>
+    <p style="font-size: 16px;">Total organization members: <strong style="color: var(--accent);">${formatNumber(memberCount)}</strong></p>
+    <p style="margin-top: 16px; color: var(--text-secondary);">This represents the developer density of the Talent Index community.</p>
+    <div style="margin-top: 28px; padding: 24px; background: var(--bg-elevated); border: 1px solid var(--border-light); border-radius: 12px; text-align: center;">
+      <p style="margin-bottom: 20px; color: var(--text-secondary);">View all members and their contributions on GitHub:</p>
       <a href="https://github.com/orgs/Talent-Index/people" 
          target="_blank" 
          class="btn-primary" 
-         style="display: inline-block; padding: 12px 24px; text-decoration: none;">
+         style="display: inline-block; padding: 12px 28px; text-decoration: none; border-radius: 8px;">
         View Organization Members →
       </a>
     </div>
   `;
   
-  openModal('🏢 Organization Members', content);
+  openModal('Organization Members', content);
 }

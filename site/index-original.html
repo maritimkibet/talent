@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talent Index - Kenya</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="assets/kenya-map.js"></script>
+</head>
+<body>
+  <!-- Loading Overlay -->
+  <div id="loading-overlay" class="loading-overlay">
+    <div class="loading-spinner"></div>
+    <p>Loading dashboard...</p>
+  </div>
+
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <h1>Talent Index - Kenya</h1>
+        <p class="subtitle">Last updated: <span id="last-updated">Just now</span></p>
+      </div>
+      <div class="header-actions">
+        <button id="export-csv" class="btn-secondary" title="Export to CSV">
+          <span>📊 Export CSV</span>
+        </button>
+        <button id="export-pdf" class="btn-secondary" title="Export to PDF">
+          <span>📄 Export PDF</span>
+        </button>
+        <button id="theme-toggle" class="btn-secondary">
+          <span id="theme-icon">🌙</span>
+        </button>
+        <a href="https://github.com/Talent-Index" target="_blank" class="btn-primary">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Enhanced Quick Stats -->
+    <section class="stats-grid">
+      <div class="stat-card clickable" onclick="showReposModal()">
+        <div class="stat-icon">📚</div>
+        <div class="stat-value" id="total-repos">-</div>
+        <div class="stat-label">Total Repositories</div>
+        <div class="stat-sublabel">Click to view all</div>
+      </div>
+      <div class="stat-card clickable" onclick="showContributorsModal()">
+        <div class="stat-icon">👥</div>
+        <div class="stat-value" id="active-contributors">-</div>
+        <div class="stat-label">Active Contributors</div>
+        <div class="stat-sublabel">Click to view all</div>
+      </div>
+      <div class="stat-card clickable" onclick="showCommitsModal()">
+        <div class="stat-icon">💻</div>
+        <div class="stat-value" id="total-commits">-</div>
+        <div class="stat-label">Total Commits</div>
+        <div class="stat-sublabel">Click to view details</div>
+      </div>
+      <div class="stat-card clickable" onclick="showActiveProjectsModal()">
+        <div class="stat-icon">🚀</div>
+        <div class="stat-value" id="active-projects">-</div>
+        <div class="stat-label">Active Projects</div>
+        <div class="stat-sublabel">Click to view (30d)</div>
+      </div>
+      <div class="stat-card clickable" onclick="showLanguagesModal()">
+        <div class="stat-icon">⭐</div>
+        <div class="stat-value" id="top-language">-</div>
+        <div class="stat-label">Top Language</div>
+        <div class="stat-sublabel">Click to view all</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">📊</div>
+        <div class="stat-value" id="avg-commits">-</div>
+        <div class="stat-label">Avg Commits/Repo</div>
+        <div class="stat-sublabel">Per repository</div>
+      </div>
+      <div class="stat-card clickable" onclick="showOrgMembersModal()">
+        <div class="stat-icon">🏢</div>
+        <div class="stat-value" id="org-members">-</div>
+        <div class="stat-label">Organization Members</div>
+        <div class="stat-sublabel">Click to view on GitHub</div>
+      </div>
+    </section>
+
+    <!-- Modal for detailed views -->
+    <div id="detailModal" class="modal">
+      <div class="modal-content">
+        <span class="modal-close" onclick="closeModal()">&times;</span>
+        <h2 id="modal-title">Details</h2>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- Charts Section -->
+    <section class="charts-grid">
+      <div class="section chart-section">
+        <h2>📈 Language Distribution</h2>
+        <div class="chart-container-small">
+          <canvas id="language-chart"></canvas>
+        </div>
+      </div>
+      <div class="section chart-section">
+        <h2>📊 Activity Timeline</h2>
+        <div class="chart-container-small">
+          <canvas id="activity-timeline"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enhanced Search and Filters -->
+    <section class="section">
+      <div class="section-header">
+        <h2>🔍 Repository Explorer</h2>
+        <div class="section-controls">
+          <input type="text" id="search-repos" placeholder="Search repos, contributors, or languages..." class="search-input">
+          <select id="language-filter" class="filter-select">
+            <option value="all">All Languages</option>
+          </select>
+          <select id="time-filter" class="filter-select">
+            <option value="7">Last 7 days</option>
+            <option value="30" selected>Last 30 days</option>
+            <option value="90">Last 90 days</option>
+            <option value="365">Last year</option>
+            <option value="all">All time</option>
+          </select>
+          <button id="clear-filters" class="btn-secondary">Clear</button>
+        </div>
+      </div>
+      
+      <!-- Results Summary -->
+      <div class="results-summary">
+        <span id="results-count">Showing all repositories</span>
+        <div class="sort-options">
+          <label>Sort by:</label>
+          <select id="sort-by" class="filter-select-small">
+            <option value="commits">Most Commits</option>
+            <option value="recent">Most Recent</option>
+            <option value="name">Name (A-Z)</option>
+            <option value="contributors">Most Contributors</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Repository</th>
+              <th>Language</th>
+              <th>Track</th>
+              <th>Commits</th>
+              <th>Contributors</th>
+              <th>Last Activity</th>
+            </tr>
+          </thead>
+          <tbody id="repos-table">
+            <tr>
+              <td colspan="7" class="loading">
+                <div class="skeleton-loader"></div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- County-Based Mapping -->
+    <section class="section">
+      <div class="section-header">
+        <h2>🗺️ Talent Distribution by County</h2>
+        <div class="section-controls">
+          <select id="county-sort" class="filter-select">
+            <option value="developers">Most Developers</option>
+            <option value="commits">Most Commits</option>
+            <option value="name">Name (A-Z)</option>
+          </select>
+        </div>
+      </div>
+      <div id="kenya-map"></div>
+    </section>
+
+    <!-- Top Contributors -->
+    <section class="section">
+      <div class="section-header">
+        <h2>🏆 Top Contributors</h2>
+        <div class="section-controls">
+          <select id="contributor-filter" class="filter-select">
+            <option value="30">Last 30 days</option>
+            <option value="90">Last 90 days</option>
+            <option value="all">All time</option>
+          </select>
+        </div>
+      </div>
+      <div class="contributors-grid" id="contributors-list">
+        <div class="loading">
+          <div class="skeleton-loader"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Talent Index Kenya | Built with ❤️ for the developer community</p>
+    </div>
+  </footer>
+
+  <!-- Modal for detailed views -->
+  <div id="detailModal" class="modal">
+    <div class="modal-content">
+      <span class="modal-close" onclick="closeModal()">&times;</span>
+      <h2 id="modal-title">Details</h2>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="assets/scripts.js"></script>
+</body>
+</html>

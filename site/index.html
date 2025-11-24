@@ -4,34 +4,61 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Talent Index - Kenya</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
   <link rel="stylesheet" href="assets/styles.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Scripts -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
   <script src="assets/kenya-map.js"></script>
+  <script src="assets/animations.js"></script>
+  <script src="assets/wow-features.js"></script>
 </head>
 <body>
+  <!-- Particle Background -->
+  <canvas id="particles-canvas"></canvas>
+
   <!-- Loading Overlay -->
   <div id="loading-overlay" class="loading-overlay">
     <div class="loading-spinner"></div>
     <p>Loading dashboard...</p>
   </div>
 
+  <!-- Premium Header -->
   <header>
     <div class="container">
       <div class="header-content">
-        <h1>Talent Index - Kenya</h1>
+        <h1 class="gradient-text">Talent Index - Kenya</h1>
         <p class="subtitle">Last updated: <span id="last-updated">Just now</span></p>
       </div>
       <div class="header-actions">
         <button id="export-csv" class="btn-secondary" title="Export to CSV">
-          <span>📊 Export CSV</span>
+          <span>Export CSV</span>
         </button>
         <button id="export-pdf" class="btn-secondary" title="Export to PDF">
-          <span>📄 Export PDF</span>
+          <span>Export PDF</span>
         </button>
-        <button id="theme-toggle" class="btn-secondary">
-          <span id="theme-icon">🌙</span>
+        <button id="theme-toggle" class="btn-secondary theme-toggle-btn" title="Toggle theme">
+          <svg class="theme-toggle-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle class="sun" cx="12" cy="12" r="5" fill="currentColor"/>
+            <g class="sun-rays">
+              <line x1="12" y1="1" x2="12" y2="3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="12" y1="21" x2="12" y2="23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="1" y1="12" x2="3" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="21" y1="12" x2="23" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </g>
+            <path class="moon" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor"/>
+          </svg>
         </button>
         <a href="https://github.com/Talent-Index" target="_blank" class="btn-primary">GitHub</a>
       </div>
@@ -39,87 +66,134 @@
   </header>
 
   <main class="container">
-    <!-- Enhanced Quick Stats -->
+    <!-- Hero Section (Avalanche-inspired) -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1 class="hero-title">Kenya's Developer Ecosystem</h1>
+        <p class="hero-subtitle">Tracking talent, innovation, and open-source contributions across Kenya's tech landscape</p>
+        <div class="hero-stats-mini">
+          <div class="hero-stat-item">
+            <span class="hero-stat-value" id="hero-repos" data-count="0">-</span>
+            <span class="hero-stat-label">Repositories</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-value" id="hero-contributors" data-count="0">-</span>
+            <span class="hero-stat-label">Contributors</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-value" id="hero-commits" data-count="0">-</span>
+            <span class="hero-stat-label">Commits</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Premium Stats Grid with Glassmorphism -->
     <section class="stats-grid">
-      <div class="stat-card clickable" onclick="showReposModal()">
-        <div class="stat-icon">📚</div>
-        <div class="stat-value" id="total-repos">-</div>
+      <div class="stat-card clickable hover-lift" onclick="showReposModal()">
+        <div class="stat-value" id="total-repos" data-count="0">-</div>
         <div class="stat-label">Total Repositories</div>
         <div class="stat-sublabel">Click to view all</div>
       </div>
-      <div class="stat-card clickable" onclick="showContributorsModal()">
-        <div class="stat-icon">👥</div>
-        <div class="stat-value" id="active-contributors">-</div>
+      
+      <div class="stat-card clickable hover-lift" onclick="showContributorsModal()">
+        <div class="stat-value" id="active-contributors" data-count="0">-</div>
         <div class="stat-label">Active Contributors</div>
         <div class="stat-sublabel">Click to view all</div>
       </div>
-      <div class="stat-card clickable" onclick="showCommitsModal()">
-        <div class="stat-icon">💻</div>
-        <div class="stat-value" id="total-commits">-</div>
+      
+      <div class="stat-card clickable hover-lift" onclick="showCommitsModal()">
+        <div class="stat-value" id="total-commits" data-count="0">-</div>
         <div class="stat-label">Total Commits</div>
         <div class="stat-sublabel">Click to view details</div>
       </div>
-      <div class="stat-card clickable" onclick="showActiveProjectsModal()">
-        <div class="stat-icon">🚀</div>
-        <div class="stat-value" id="active-projects">-</div>
+      
+      <div class="stat-card clickable hover-lift" onclick="showActiveProjectsModal()">
+        <div class="stat-value" id="active-projects" data-count="0">-</div>
         <div class="stat-label">Active Projects</div>
-        <div class="stat-sublabel">Click to view (30d)</div>
+        <div class="stat-sublabel">Last 30 days</div>
       </div>
-      <div class="stat-card clickable" onclick="showLanguagesModal()">
-        <div class="stat-icon">⭐</div>
+      
+      <div class="stat-card clickable hover-lift" onclick="showLanguagesModal()">
         <div class="stat-value" id="top-language">-</div>
         <div class="stat-label">Top Language</div>
         <div class="stat-sublabel">Click to view all</div>
       </div>
-      <div class="stat-card">
-        <div class="stat-icon">📊</div>
-        <div class="stat-value" id="avg-commits">-</div>
+      
+      <div class="stat-card hover-lift">
+        <div class="stat-value" id="avg-commits" data-count="0">-</div>
         <div class="stat-label">Avg Commits/Repo</div>
         <div class="stat-sublabel">Per repository</div>
       </div>
-      <div class="stat-card clickable" onclick="showOrgMembersModal()">
+      
+      <div class="stat-card clickable hover-lift" onclick="showOrgMembersModal()">
         <div class="stat-icon">🏢</div>
-        <div class="stat-value" id="org-members">-</div>
+        <div class="stat-value" id="org-members" data-count="0">-</div>
         <div class="stat-label">Organization Members</div>
         <div class="stat-sublabel">Click to view on GitHub</div>
       </div>
+
+      <div class="stat-card hover-lift">
+        <div class="stat-icon">⭐</div>
+        <div class="stat-value" id="total-stars" data-count="0">-</div>
+        <div class="stat-label">Total Stars</div>
+        <div class="stat-sublabel">GitHub stars</div>
+      </div>
+
+      <div class="stat-card hover-lift">
+        <div class="stat-icon">🍴</div>
+        <div class="stat-value" id="total-forks" data-count="0">-</div>
+        <div class="stat-label">Total Forks</div>
+        <div class="stat-sublabel">Repository forks</div>
+      </div>
     </section>
 
-    <!-- Modal for detailed views -->
-    <div id="detailModal" class="modal">
-      <div class="modal-content">
-        <span class="modal-close" onclick="closeModal()">&times;</span>
-        <h2 id="modal-title">Details</h2>
-        <div id="modal-body"></div>
+    <!-- Live Activity Feed -->
+    <section class="activity-feed glass">
+      <div class="activity-feed-header">
+        <h3>Live Activity</h3>
+        <span class="pulse-dot"></span>
       </div>
-    </div>
+      <div id="activity-feed-content" class="activity-feed-content">
+        <div class="activity-item skeleton-loader"></div>
+      </div>
+    </section>
 
-    <!-- Charts Section -->
+    <!-- Achievement Badges -->
+    <section class="achievements-section glass">
+      <h2>Community Achievements</h2>
+      <div id="achievements-grid" class="achievements-grid">
+        <div class="skeleton-loader"></div>
+      </div>
+    </section>
+
+    <!-- Premium Charts Section -->
     <section class="charts-grid">
-      <div class="section chart-section">
-        <h2>📈 Language Distribution</h2>
+      <div class="section chart-section glass hover-glow">
+        <h2>Language Distribution</h2>
         <div class="chart-container-small">
           <canvas id="language-chart"></canvas>
         </div>
       </div>
-      <div class="section chart-section">
-        <h2>📊 Activity Timeline</h2>
+      
+      <div class="section chart-section glass hover-glow">
+        <h2>Activity Timeline</h2>
         <div class="chart-container-small">
           <canvas id="activity-timeline"></canvas>
         </div>
       </div>
     </section>
 
-    <!-- Enhanced Search and Filters -->
-    <section class="section">
+    <!-- Enhanced Repository Explorer -->
+    <section class="section glass">
       <div class="section-header">
-        <h2>🔍 Repository Explorer</h2>
+        <h2>Repository Explorer</h2>
         <div class="section-controls">
-          <input type="text" id="search-repos" placeholder="Search repos, contributors, or languages..." class="search-input">
-          <select id="language-filter" class="filter-select">
+          <input type="text" id="search-repos" placeholder="Search repos, contributors, or languages..." class="search-input focus-ring">
+          <select id="language-filter" class="filter-select focus-ring">
             <option value="all">All Languages</option>
           </select>
-          <select id="time-filter" class="filter-select">
+          <select id="time-filter" class="filter-select focus-ring">
             <option value="7">Last 7 days</option>
             <option value="30" selected>Last 30 days</option>
             <option value="90">Last 90 days</option>
@@ -135,16 +209,20 @@
         <span id="results-count">Showing all repositories</span>
         <div class="sort-options">
           <label>Sort by:</label>
-          <select id="sort-by" class="filter-select-small">
+          <select id="sort-by" class="filter-select-small focus-ring">
             <option value="commits">Most Commits</option>
             <option value="recent">Most Recent</option>
             <option value="name">Name (A-Z)</option>
             <option value="contributors">Most Contributors</option>
+            <option value="stars">Most Stars</option>
           </select>
+          <button id="toggle-view" class="btn-secondary" title="Toggle view">
+            <span id="view-icon">📋</span>
+          </button>
         </div>
       </div>
 
-      <div class="table-wrapper">
+      <div class="table-wrapper" id="table-view">
         <table class="data-table">
           <thead>
             <tr>
@@ -154,26 +232,32 @@
               <th>Track</th>
               <th>Commits</th>
               <th>Contributors</th>
+              <th>Stars</th>
               <th>Last Activity</th>
             </tr>
           </thead>
           <tbody id="repos-table">
             <tr>
-              <td colspan="7" class="loading">
+              <td colspan="8" class="loading">
                 <div class="skeleton-loader"></div>
               </td>
             </tr>
           </tbody>
         </table>
       </div>
+
+      <!-- Card View (Alternative) -->
+      <div class="repos-cards-grid" id="cards-view" style="display: none;">
+        <div class="skeleton-loader"></div>
+      </div>
     </section>
 
-    <!-- County-Based Mapping -->
-    <section class="section">
+    <!-- Enhanced Kenya County Map -->
+    <section class="section glass">
       <div class="section-header">
-        <h2>🗺️ Talent Distribution by County</h2>
+        <h2>Talent Distribution by County</h2>
         <div class="section-controls">
-          <select id="county-sort" class="filter-select">
+          <select id="county-sort" class="filter-select focus-ring">
             <option value="developers">Most Developers</option>
             <option value="commits">Most Commits</option>
             <option value="name">Name (A-Z)</option>
@@ -183,12 +267,12 @@
       <div id="kenya-map"></div>
     </section>
 
-    <!-- Top Contributors -->
-    <section class="section">
+    <!-- Enhanced Top Contributors -->
+    <section class="section glass">
       <div class="section-header">
-        <h2>🏆 Top Contributors</h2>
+        <h2>Top Contributors</h2>
         <div class="section-controls">
-          <select id="contributor-filter" class="filter-select">
+          <select id="contributor-filter" class="filter-select focus-ring">
             <option value="30">Last 30 days</option>
             <option value="90">Last 90 days</option>
             <option value="all">All time</option>
@@ -203,13 +287,14 @@
     </section>
   </main>
 
+  <!-- Premium Footer -->
   <footer>
     <div class="container">
-      <p>&copy; 2025 Talent Index Kenya | Built with ❤️ for the developer community</p>
+      <p>&copy; 2025 Talent Index Kenya | Tracking Kenya's developer ecosystem</p>
     </div>
   </footer>
 
-  <!-- Modal for detailed views -->
+  <!-- Premium Modal -->
   <div id="detailModal" class="modal">
     <div class="modal-content">
       <span class="modal-close" onclick="closeModal()">&times;</span>
@@ -218,6 +303,7 @@
     </div>
   </div>
 
+  <!-- Main Script -->
   <script src="assets/scripts.js"></script>
 </body>
 </html>
