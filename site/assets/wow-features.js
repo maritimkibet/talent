@@ -263,7 +263,9 @@ class AchievementSystem {
   render() {
     this.container.innerHTML = this.achievements.map(achievement => `
       <div class="achievement-badge ${achievement.unlocked ? '' : 'locked'}" 
-           title="${achievement.description}">
+           title="${achievement.description}"
+           onclick="showAchievementDetails('${achievement.id}', '${achievement.title}', '${achievement.description}', ${achievement.progress}, ${achievement.unlocked})"
+           style="cursor: pointer;">
         <div class="achievement-icon">${achievement.icon}</div>
         <div class="achievement-title">${achievement.title}</div>
         <div class="achievement-desc">${achievement.description}</div>
@@ -427,6 +429,83 @@ function formatNumber(num) {
   return num.toLocaleString();
 }
 
+// ===== ACHIEVEMENT DETAILS MODAL =====
+function showAchievementDetails(id, title, description, progress, unlocked) {
+  const modal = document.createElement('div');
+  modal.className = 'modal-overlay';
+  modal.style.cssText = `
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+    backdrop-filter: blur(10px);
+  `;
+  
+  const statusEmoji = unlocked ? '✅' : '🔒';
+  const statusText = unlocked ? 'Unlocked!' : `${Math.round(progress)}% Complete`;
+  
+  modal.innerHTML = `
+    <div style="
+      background: var(--card-bg);
+      border-radius: 20px;
+      padding: 40px;
+      max-width: 500px;
+      width: 90%;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+      border: 1px solid var(--border-color);
+      text-align: center;
+    ">
+      <div style="font-size: 80px; margin-bottom: 20px;">${statusEmoji}</div>
+      <h2 style="font-size: 32px; margin-bottom: 10px; color: var(--text-primary);">${title}</h2>
+      <p style="font-size: 18px; color: var(--text-secondary); margin-bottom: 30px;">${description}</p>
+      
+      <div style="margin-bottom: 30px;">
+        <div style="
+          background: var(--bg-secondary);
+          height: 20px;
+          border-radius: 10px;
+          overflow: hidden;
+          margin-bottom: 10px;
+        ">
+          <div style="
+            background: linear-gradient(90deg, #6366f1, #8b5cf6);
+            height: 100%;
+            width: ${progress}%;
+            transition: width 0.3s ease;
+          "></div>
+        </div>
+        <div style="font-size: 16px; color: var(--text-secondary);">${statusText}</div>
+      </div>
+      
+      <button onclick="this.closest('.modal-overlay').remove()" style="
+        background: linear-gradient(135deg, #6366f1, #8b5cf6);
+        color: white;
+        border: none;
+        padding: 12px 30px;
+        border-radius: 10px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: transform 0.2s;
+      " onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+        Close
+      </button>
+    </div>
+  `;
+  
+  modal.onclick = (e) => {
+    if (e.target === modal) modal.remove();
+  };
+  
+  document.body.appendChild(modal);
+}
+
 // ===== INITIALIZE WOW FEATURES =====
 function initializeWowFeatures(data) {
   // Particle background
@@ -451,4 +530,5 @@ function initializeWowFeatures(data) {
 if (typeof window !== 'undefined') {
   window.initializeWowFeatures = initializeWowFeatures;
   window.RepositoryCardsView = RepositoryCardsView;
+  window.showAchievementDetails = showAchievementDetails;
 }
