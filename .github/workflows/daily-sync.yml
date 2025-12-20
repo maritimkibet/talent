@@ -33,21 +33,32 @@ jobs:
           cd backend
           python enhanced_sync.py
       
+      - name: Check for changes
+        id: check_changes
+        run: |
+          if git diff --quiet site/stats.json; then
+            echo "changes=false" >> $GITHUB_OUTPUT
+          else
+            echo "changes=true" >> $GITHUB_OUTPUT
+          fi
+      
       - name: Commit updated stats
+        if: steps.check_changes.outputs.changes == 'true'
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add site/stats.json
-          git diff --quiet && git diff --staged --quiet || git commit -m "🤖 Auto-update stats [$(date +'%Y-%m-%d %H:%M')]"
+          git commit -m "🤖 Auto-update stats [$(date +'%Y-%m-%d %H:%M')]"
       
       - name: Push changes
+        if: steps.check_changes.outputs.changes == 'true'
         uses: ad-m/github-push-action@master
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           branch: ${{ github.ref }}
       
       - name: Deploy to Firebase
-        if: success()
+        if: success() && steps.check_changes.outputs.changes == 'true'
         run: |
           npm install -g firebase-tools
           firebase deploy --only hosting --token ${{ secrets.FIREBASE_TOKEN }}
@@ -56,4 +67,11 @@ jobs:
         if: failure()
         run: |
           echo "❌ Daily sync failed! Check the logs."
+          echo "Failed step: ${{ job.status }}"
           # Add notification logic here (email, Slack, etc.)
+      
+      - name: Notify on success
+        if: success() && steps.check_changes.outputs.changes == 'true'
+        run: |
+          echo "✅ Daily sync completed successfully!"
+          echo "Stats updated and deployed."
